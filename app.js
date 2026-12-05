@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Klara Weber — Navigation, Ticketshop ("Erst buchen, dann Termin wählen"),
+   Klara Weber — Navigation, Direktbuchung ("Erst buchen, dann Termin wählen"),
    Termin-Scheduler mit Buchungscode & .ics Kalender-Export
    ========================================================================== */
 
@@ -14,10 +14,9 @@
       id: "walk-60",
       cat: "einzel",
       title: "Walk & Talk Einzelberatung (60 Min.)",
-      subtitle: "Systemische & psychologische Begleitung in Trier & Umgebung",
+      meta: "1 Termin frei wählbar · Walk & Talk in Trier, aufsuchend oder online",
       price: 95,
       sessions: 1,
-      durationMin: 60,
       isGroup: false,
       modes: [
         "Walk & Talk (Trierer Stadtwald / Moselufer)",
@@ -29,10 +28,9 @@
       id: "walk-90",
       cat: "einzel",
       title: "Walk & Talk Vertiefung (90 Min.)",
-      subtitle: "Ausführliche Begleitung in der Natur für tiefere Klärung",
+      meta: "1 Termin frei wählbar · 90 Minuten in der Natur oder online",
       price: 135,
       sessions: 1,
-      durationMin: 90,
       isGroup: false,
       modes: [
         "Walk & Talk (Trierer Stadtwald / Moselufer)",
@@ -44,10 +42,9 @@
       id: "mama-60",
       cat: "mama",
       title: "Mama-Sprechstunde (60 Min.)",
-      subtitle: "Geschützter Raum für Mental Load & Alltag – auch online",
+      meta: "1 Termin frei wählbar · Online, telefonisch oder Spaziergang in Trier",
       price: 85,
       sessions: 1,
-      durationMin: 60,
       isGroup: false,
       modes: [
         "Online (Video – flexibel von zu Hause)",
@@ -59,10 +56,9 @@
       id: "mama-3er",
       cat: "mama",
       title: "Mama-Begleitpaket (3 × 60 Min.)",
-      subtitle: "Drei frei wählbare Termine innerhalb von 6 Monaten",
+      meta: "3 flexibel terminierbare Einheiten innerhalb von 6 Monaten",
       price: 235,
       sessions: 3,
-      durationMin: 60,
       isGroup: false,
       modes: [
         "Online (Video)",
@@ -74,41 +70,38 @@
       id: "mama-traeume",
       cat: "gruppen",
       title: "Mama-(T)Räume · Workshop-Ticket",
-      subtitle: "Ziel- & Visionsarbeit für Mütter inkl. Material & Kräutertee",
+      meta: "Samstags-Workshop (4 Std.) in Trier · inkl. Material & Kräutertee",
       price: 120,
       sessions: 1,
-      durationMin: 240,
       isGroup: true,
       modes: ["Präsenz-Workshop in Trier (Kleingruppe)"],
       groupDates: [
-        { label: "Sa, 16.01.", full: "Samstag, 16. Januar", time: "10:00 – 14:00 Uhr" },
-        { label: "Sa, 06.02.", full: "Samstag, 06. Februar", time: "10:00 – 14:00 Uhr" },
-        { label: "Sa, 27.02.", full: "Samstag, 27. Februar", time: "10:00 – 14:00 Uhr" },
+        { full: "Samstag, 16. Januar", time: "10:00 – 14:00 Uhr" },
+        { full: "Samstag, 06. Februar", time: "10:00 – 14:00 Uhr" },
+        { full: "Samstag, 27. Februar", time: "10:00 – 14:00 Uhr" },
       ],
     },
     "soul-circle": {
       id: "soul-circle",
       cat: "gruppen",
       title: "Business Soul Circle · Platz-Ticket",
-      subtitle: "4 Treffen für Gründerinnen (Online + Natur-Auftakt in Trier)",
+      meta: "Komplette 4er-Runde für Gründerinnen · Online & Natur-Auftakt in Trier",
       price: 290,
       sessions: 1,
-      durationMin: 120,
       isGroup: true,
       modes: ["Circle-Runde (Hybrid: Trier & Online)"],
       groupDates: [
-        { label: "Start 21.01.", full: "Runde Januar (ab Do, 21.01.)", time: "18:30 – 20:30 Uhr" },
-        { label: "Start 18.02.", full: "Runde Februar (ab Do, 18.02.)", time: "18:30 – 20:30 Uhr" },
+        { full: "Runde Januar (ab Do, 21.01.)", time: "18:30 – 20:30 Uhr" },
+        { full: "Runde Februar (ab Do, 18.02.)", time: "18:30 – 20:30 Uhr" },
       ],
     },
     kennenlernen: {
       id: "kennenlernen",
       cat: "einzel",
       title: "Kennenlerngespräch (20 Min.)",
-      subtitle: "Kostenloses, unverbindliches Vorgespräch",
+      meta: "Kostenfreies Vorgespräch per Telefon oder Video",
       price: 0,
       sessions: 1,
-      durationMin: 20,
       isGroup: false,
       modes: ["Videocall", "Telefonat (Ich rufe dich an)"],
     },
@@ -135,7 +128,7 @@
   ];
 
   const STORAGE_KEY = "kw_booked_tickets_v1";
-  let cart = [];
+  let selectedTicketId = null;
   let bookedTickets = loadBookedTickets();
   let activeTicketCode = null;
   let selectedDateObj = INDIVIDUAL_DATES[0];
@@ -154,7 +147,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(bookedTickets));
     } catch (_) {
-      // Ignore storage quota / sandbox restrictions
+      // Ignore storage restrictions
     }
   }
 
@@ -163,8 +156,7 @@
   }
 
   function generateCode() {
-    const num = Math.floor(1000 + Math.random() * 9000);
-    return `KW-26-${num}`;
+    return `KW-26-${Math.floor(1000 + Math.random() * 9000)}`;
   }
 
   /* ------------------------------------------------------------------------
@@ -203,7 +195,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     Ticketshop Step Switching ("1. Buchen" vs. "2. Termin wählen")
+     Ticketshop Steps ("01 Buchen" vs. "02 Termin wählen")
      ------------------------------------------------------------------------ */
   function setShopStep(stepName) {
     document.querySelectorAll(".shop-step-btn").forEach((btn) => {
@@ -219,109 +211,65 @@
   }
 
   /* ------------------------------------------------------------------------
-     Step 1: Cart / Bestellzettel
+     Step 1: Direct Single-Ticket Selection (No Shopping Cart)
      ------------------------------------------------------------------------ */
-  function addToCart(ticketId) {
-    const item = TICKET_CATALOG[ticketId];
-    if (!item) return;
-    const existing = cart.find((c) => c.id === ticketId);
-    if (existing) {
-      existing.qty += 1;
-    } else {
-      cart.push({ id: ticketId, qty: 1 });
+  function selectOfferForBooking(ticketId, scrollToPanel) {
+    const info = TICKET_CATALOG[ticketId];
+    if (!info) return;
+
+    selectedTicketId = ticketId;
+
+    document.querySelectorAll("[data-ticket-row]").forEach((row) => {
+      const isSelected = row.dataset.ticketRow === ticketId;
+      row.classList.toggle("is-selected", isSelected);
+      const btn = row.querySelector("[data-choose-ticket]");
+      if (btn) btn.textContent = isSelected ? "Ausgewählt ✓" : "Buchen";
+    });
+
+    const emptyState = document.getElementById("bookingEmptyState");
+    const selectedWrap = document.getElementById("bookingSelectedWrap");
+    const titleEl = document.getElementById("selectedOfferTitle");
+    const priceEl = document.getElementById("selectedOfferPrice");
+    const metaEl = document.getElementById("selectedOfferMeta");
+    const paymentField = document.getElementById("shopPaymentField");
+
+    if (emptyState) emptyState.style.display = "none";
+    if (selectedWrap) selectedWrap.style.display = "block";
+    if (titleEl) titleEl.textContent = info.title;
+    if (priceEl) priceEl.textContent = formatEuro(info.price);
+    if (metaEl) metaEl.textContent = info.meta;
+    if (paymentField) paymentField.style.display = info.price === 0 ? "none" : "block";
+
+    if (scrollToPanel && window.innerWidth <= 960) {
+      const panel = document.getElementById("directBookingPanel");
+      if (panel) panel.scrollIntoView({ behavior: "smooth", block: "start" });
     }
-    renderCart();
-  }
-
-  function updateQty(ticketId, delta) {
-    const idx = cart.findIndex((c) => c.id === ticketId);
-    if (idx === -1) return;
-    cart[idx].qty += delta;
-    if (cart[idx].qty <= 0) {
-      cart.splice(idx, 1);
-    }
-    renderCart();
-  }
-
-  function renderCart() {
-    const listEl = document.getElementById("cartItems");
-    const totalEl = document.getElementById("cartTotal");
-    const countEl = document.getElementById("cartCount");
-    const checkoutFields = document.getElementById("checkoutFields");
-    if (!listEl) return;
-
-    const totalCount = cart.reduce((sum, c) => sum + c.qty, 0);
-    if (countEl) countEl.textContent = `${totalCount} ${totalCount === 1 ? "Position" : "Positionen"}`;
-
-    if (cart.length === 0) {
-      listEl.innerHTML =
-        '<div class="cart-empty">Wähle links ein Ticket oder Paket aus, um es auf deinen Bestellzettel zu legen.</div>';
-      if (totalEl) totalEl.textContent = "0 €";
-      if (checkoutFields) checkoutFields.style.display = "none";
-      return;
-    }
-
-    let total = 0;
-    listEl.innerHTML = cart
-      .map((entry) => {
-        const info = TICKET_CATALOG[entry.id];
-        const lineSum = info.price * entry.qty;
-        total += lineSum;
-        return `
-          <div class="cart-item">
-            <div>
-              <span class="cart-item-title">${info.title}</span>
-              <span class="cart-item-sub">${info.sessions > 1 ? `${info.sessions} Termine inklusive` : "1 Termin flexibel wählbar"}</span>
-              <div class="qty-controls">
-                <button type="button" class="qty-btn" data-qty-id="${entry.id}" data-qty-delta="-1" aria-label="Weniger">−</button>
-                <span>${entry.qty}</span>
-                <button type="button" class="qty-btn" data-qty-id="${entry.id}" data-qty-delta="1" aria-label="Mehr">+</button>
-              </div>
-            </div>
-            <div style="text-align:right; font-family: var(--serif); font-size: 1.05rem; color: var(--moss-ink);">
-              ${formatEuro(lineSum)}
-            </div>
-          </div>
-        `;
-      })
-      .join("");
-
-    if (totalEl) totalEl.textContent = formatEuro(total);
-    if (checkoutFields) checkoutFields.style.display = "grid";
   }
 
   function handleCheckoutSubmit(e) {
     e.preventDefault();
-    if (cart.length === 0) return;
+    if (!selectedTicketId || !TICKET_CATALOG[selectedTicketId]) return;
 
+    const info = TICKET_CATALOG[selectedTicketId];
     const buyerName = document.getElementById("shopName").value.trim();
     const buyerEmail = document.getElementById("shopEmail").value.trim();
-    const payment = document.getElementById("shopPayment").value;
+    const payment = info.price === 0 ? "Kostenfrei" : document.getElementById("shopPayment").value;
 
-    const newlyCreated = [];
-    cart.forEach((entry) => {
-      const info = TICKET_CATALOG[entry.id];
-      for (let i = 0; i < entry.qty; i++) {
-        const record = {
-          code: generateCode(),
-          ticketId: info.id,
-          title: info.title,
-          price: info.price,
-          sessionsTotal: info.sessions,
-          appointments: [],
-          buyerName,
-          buyerEmail,
-          payment,
-          bookedAt: new Date().toLocaleDateString("de-DE"),
-        };
-        bookedTickets.unshift(record);
-        newlyCreated.push(record);
-      }
-    });
+    const record = {
+      code: generateCode(),
+      ticketId: info.id,
+      title: info.title,
+      price: info.price,
+      sessionsTotal: info.sessions,
+      appointments: [],
+      buyerName,
+      buyerEmail,
+      payment,
+      bookedAt: new Date().toLocaleDateString("de-DE"),
+    };
 
+    bookedTickets.unshift(record);
     saveBookedTickets();
-    cart = [];
-    renderCart();
     updateStep2Badge();
 
     const confirmWrap = document.getElementById("orderConfirmation");
@@ -330,35 +278,30 @@
         <span class="kicker">Buchung erfolgreich</span>
         <h3 style="margin-bottom: 6px;">Vielen Dank, ${buyerName} — dein Ticket ist bereit!</h3>
         <p style="font-size: 0.92rem; margin-bottom: 14px;">
-          Du kannst jetzt sofort deinen Wunschtermin wählen oder den Buchungscode später jederzeit wieder einlösen.
+          Du kannst jetzt direkt deinen Wunschtermin wählen oder den Buchungscode später jederzeit wieder einlösen.
         </p>
-        ${newlyCreated
-          .map(
-            (t) => `
-          <div class="paper-ticket">
-            <div class="paper-ticket-top">
-              <div>
-                <div style="font-family: var(--serif); font-size: 1.15rem; color: var(--moss-ink);">${t.title}</div>
-                <div style="font-size: 0.82rem; color: var(--ink-muted);">Gebucht am ${t.bookedAt} · ${t.payment}</div>
-              </div>
-              <span class="ticket-code-tag">${t.code}</span>
+        <div class="paper-ticket">
+          <div class="paper-ticket-top">
+            <div>
+              <div style="font-weight: 700; font-size: 1.08rem; color: var(--petrol);">${record.title}</div>
+              <div style="font-size: 0.82rem; color: var(--ink-muted);">Gebucht am ${record.bookedAt} · ${record.payment}</div>
             </div>
-            <div class="paper-ticket-body">
-              <div>Status: <span class="ticket-status">Gebucht · ${t.sessionsTotal} ${t.sessionsTotal === 1 ? "Termin offen" : "Termine offen"}</span></div>
-              <div style="margin-top: 8px;">
-                <button type="button" class="btn btn--clay btn--sm" data-schedule-code="${t.code}">
-                  Jetzt Wunschtermin für ${t.code} wählen &rarr;
-                </button>
-              </div>
+            <span class="ticket-code-tag">${record.code}</span>
+          </div>
+          <div class="paper-ticket-body">
+            <div>Status: <span class="ticket-status">Gebucht · ${record.sessionsTotal} ${record.sessionsTotal === 1 ? "Termin offen" : "Termine offen"}</span></div>
+            <div style="margin-top: 8px;">
+              <button type="button" class="btn btn--clay btn--sm" data-schedule-code="${record.code}">
+                Jetzt Wunschtermin für ${record.code} wählen &rarr;
+              </button>
             </div>
           </div>
-        `
-          )
-          .join("")}
+        </div>
       `;
       confirmWrap.style.display = "block";
       confirmWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
+
     e.target.reset();
   }
 
@@ -370,7 +313,7 @@
       0
     );
     if (openCount > 0) {
-      sub.textContent = `${openCount} offene${openCount === 1 ? "r Termin" : " Termine"} bereit zur Auswahl`;
+      sub.textContent = `${openCount} ${openCount === 1 ? "offener Termin" : "offene Termine"} bereit zur Auswahl`;
     } else {
       sub.textContent = "Nach der Buchung mit deinem Buchungscode";
     }
@@ -386,7 +329,7 @@
     if (bookedTickets.length === 0) {
       container.innerHTML = `
         <p style="font-size: 0.9rem; color: var(--ink-muted); margin-top: 8px;">
-          Du hast in dieser Sitzung noch kein Ticket gebucht. Wähle zuerst im Schritt 1 dein gewünschtes Angebot.
+          Du hast in dieser Sitzung noch kein Ticket gebucht. Wähle zuerst in Schritt 1 dein gewünschtes Angebot.
         </p>
         <button type="button" class="btn btn--line btn--sm" data-goto-step="buchen">
           &larr; Zurück zum Ticketshop
@@ -408,7 +351,7 @@
                 ${isDone ? "Terminiert" : `${remaining} offen`}
               </span>
             </div>
-            <div style="font-family:var(--serif); font-size:1.05rem; color:var(--moss-ink);">${t.title}</div>
+            <div style="font-weight:600; font-size:0.95rem; color:var(--petrol);">${t.title}</div>
             <div style="font-size:0.8rem; color:var(--ink-muted);">${t.buyerName} · ${t.appointments.length}/${t.sessionsTotal} gewählt</div>
           </button>
         `;
@@ -426,7 +369,7 @@
         <span class="kicker">Erst buchen, dann Termin wählen</span>
         <h3>Bitte wähle zuerst ein gebuchtes Ticket</h3>
         <p>
-          Sobald du im Schritt 1 ein Ticket gebucht hast, erhältst du deinen persönlichen Buchungscode (z. B. <code>KW-26-4821</code>). Mit diesem Code schaltest du hier die freie Terminwahl frei.
+          Sobald du in Schritt 1 dein Angebot buchst, erhältst du deinen persönlichen Buchungscode (z. B. <code>KW-26-4821</code>). Mit diesem Code schaltest du hier die freie Terminwahl frei.
         </p>
         <div style="margin-top: 18px;">
           <button type="button" class="btn btn--clay" data-goto-step="buchen">Zum Ticketshop (Schritt 1) &rarr;</button>
@@ -632,25 +575,14 @@
       const ticketId = buyTrigger.dataset.buyTicket;
       setActivePage("ticketshop");
       setShopStep("buchen");
-      addToCart(ticketId);
+      selectOfferForBooking(ticketId, true);
       return;
     }
 
-    const addBtn = event.target.closest("[data-add-ticket]");
-    if (addBtn) {
+    const chooseBtn = event.target.closest("[data-choose-ticket]");
+    if (chooseBtn) {
       event.preventDefault();
-      addToCart(addBtn.dataset.addTicket);
-      const oldText = addBtn.textContent;
-      addBtn.textContent = "Auf dem Zettel ✓";
-      setTimeout(() => {
-        addBtn.textContent = oldText;
-      }, 1100);
-      return;
-    }
-
-    const qtyBtn = event.target.closest("[data-qty-id]");
-    if (qtyBtn) {
-      updateQty(qtyBtn.dataset.qtyId, parseInt(qtyBtn.dataset.qtyDelta, 10));
+      selectOfferForBooking(chooseBtn.dataset.chooseTicket, true);
       return;
     }
 
@@ -884,7 +816,6 @@
   }
 
   // Init
-  renderCart();
   updateStep2Badge();
   const initialHash = window.location.hash.replace("#", "") || "start";
   setActivePage(initialHash);

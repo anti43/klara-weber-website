@@ -872,7 +872,7 @@
               </div>
 
               <div class="ticket-list">
-                <article class="ticket-row" data-cat="einzel">
+                <article class="ticket-row" data-cat="einzel" data-ticket-row="walk-60">
                   <div>
                     <span class="ticket-cat">Einzelbegleitung · Walk &amp; Talk</span>
                     <h3>Walk &amp; Talk Einzelberatung (60 Min.)</h3>
@@ -881,11 +881,11 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">95 €</span>
-                    <button type="button" class="btn btn--moss btn--sm" data-add-ticket="walk-60">+ Auswählen</button>
+                    <button type="button" class="btn btn--moss btn--sm" data-choose-ticket="walk-60">Buchen</button>
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="einzel">
+                <article class="ticket-row" data-cat="einzel" data-ticket-row="walk-90">
                   <div>
                     <span class="ticket-cat">Einzelbegleitung · Intensiv</span>
                     <h3>Walk &amp; Talk Vertiefung (90 Min.)</h3>
@@ -894,11 +894,11 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">135 €</span>
-                    <button type="button" class="btn btn--moss btn--sm" data-add-ticket="walk-90">+ Auswählen</button>
+                    <button type="button" class="btn btn--moss btn--sm" data-choose-ticket="walk-90">Buchen</button>
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="mama">
+                <article class="ticket-row" data-cat="mama" data-ticket-row="mama-60">
                   <div>
                     <span class="ticket-cat">Für Mütter · Auch online</span>
                     <h3>Mama-Sprechstunde (60 Min.)</h3>
@@ -907,11 +907,11 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">85 €</span>
-                    <button type="button" class="btn btn--moss btn--sm" data-add-ticket="mama-60">+ Auswählen</button>
+                    <button type="button" class="btn btn--moss btn--sm" data-choose-ticket="mama-60">Buchen</button>
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="mama">
+                <article class="ticket-row" data-cat="mama" data-ticket-row="mama-3er">
                   <div>
                     <span class="ticket-cat">Für Mütter · Begleitpaket</span>
                     <h3>Mama-Begleitpaket (3 × 60 Min.)</h3>
@@ -920,11 +920,11 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">235 €</span>
-                    <button type="button" class="btn btn--moss btn--sm" data-add-ticket="mama-3er">+ Auswählen</button>
+                    <button type="button" class="btn btn--moss btn--sm" data-choose-ticket="mama-3er">Buchen</button>
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="gruppen">
+                <article class="ticket-row" data-cat="gruppen" data-ticket-row="mama-traeume">
                   <div>
                     <span class="ticket-cat">Workshop · Ziel- &amp; Visionsarbeit</span>
                     <h3>Mama-(T)Räume · Workshop-Ticket</h3>
@@ -933,11 +933,11 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">120 €</span>
-                    <button type="button" class="btn btn--moss btn--sm" data-add-ticket="mama-traeume">+ Auswählen</button>
+                    <button type="button" class="btn btn--moss btn--sm" data-choose-ticket="mama-traeume">Buchen</button>
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="gruppen">
+                <article class="ticket-row" data-cat="gruppen" data-ticket-row="soul-circle">
                   <div>
                     <span class="ticket-cat">Für Gründerinnen · 4 Treffen</span>
                     <h3>Business Soul Circle · Platz-Ticket</h3>
@@ -946,11 +946,11 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">290 €</span>
-                    <button type="button" class="btn btn--moss btn--sm" data-add-ticket="soul-circle">+ Auswählen</button>
+                    <button type="button" class="btn btn--moss btn--sm" data-choose-ticket="soul-circle">Buchen</button>
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="einzel">
+                <article class="ticket-row" data-cat="einzel" data-ticket-row="kennenlernen">
                   <div>
                     <span class="ticket-cat">Unverbindlicher Einstieg</span>
                     <h3>Kennenlerngespräch (20 Min.)</h3>
@@ -959,7 +959,7 @@
                   </div>
                   <div class="ticket-action-col">
                     <span class="ticket-price">0 €</span>
-                    <button type="button" class="btn btn--line btn--sm" data-add-ticket="kennenlernen">+ Auswählen</button>
+                    <button type="button" class="btn btn--line btn--sm" data-choose-ticket="kennenlernen">Buchen</button>
                   </div>
                 </article>
               </div>
@@ -970,22 +970,27 @@
               </p>
             </div>
 
-            <!-- Bestellzettel / Checkout -->
-            <aside class="order-slip" aria-label="Bestellzettel">
-              <div class="order-slip-head">
-                <h3>Dein Bestellzettel</h3>
-                <span id="cartCount" style="font-size: 0.82rem; color: var(--ink-muted);">0 Positionen</span>
+            <!-- Direktbuchung (ein einzelnes Angebot, kein Warenkorb) -->
+            <aside id="directBookingPanel" class="order-slip" aria-label="Direktbuchung">
+              <span class="kicker" style="margin-bottom: 6px;">Schritt 01 · Direktbuchung</span>
+
+              <div id="bookingEmptyState">
+                <h3 style="margin-bottom: 8px;">Angebot auswählen</h3>
+                <p class="booking-empty-hint">
+                  Klicke links bei deinem gewünschten Angebot auf <strong>„Buchen“</strong>. Danach schließt du hier in 30 Sekunden ab und erhältst sofort deinen Buchungscode für die Terminwahl.
+                </p>
               </div>
 
-              <div id="cartItems" class="cart-items"></div>
+              <div id="bookingSelectedWrap" style="display: none;">
+                <div class="selected-offer-summary">
+                  <div class="selected-offer-header">
+                    <span id="selectedOfferTitle" class="selected-offer-title"></span>
+                    <span id="selectedOfferPrice" class="selected-offer-price"></span>
+                  </div>
+                  <div id="selectedOfferMeta" class="selected-offer-meta"></div>
+                </div>
 
-              <div class="cart-total-row">
-                <span style="font-weight: 500; color: var(--moss-ink);">Gesamtbetrag</span>
-                <span id="cartTotal" class="cart-total-amount">0 €</span>
-              </div>
-
-              <form id="shopCheckoutForm">
-                <div id="checkoutFields" class="form-stack" style="display: none;">
+                <form id="shopCheckoutForm" class="form-stack">
                   <div class="field">
                     <label for="shopName">Vor- und Nachname *</label>
                     <input id="shopName" type="text" required placeholder="Dein Name" />
@@ -994,7 +999,7 @@
                     <label for="shopEmail">E-Mail für Ticket &amp; Buchungscode *</label>
                     <input id="shopEmail" type="email" required placeholder="name@beispiel.de" />
                   </div>
-                  <div class="field">
+                  <div id="shopPaymentField" class="field">
                     <label for="shopPayment">Zahlungsart</label>
                     <select id="shopPayment">
                       <option value="Rechnung / Überweisung">Rechnung / Überweisung</option>
@@ -1005,7 +1010,7 @@
                   </div>
                   <label class="checkbox-line">
                     <input type="checkbox" required />
-                    <span>Ich buche das Ticket verbindlich. Meinen Wunschtermin wähle ich direkt im Anschluss oder später mit dem Buchungscode.</span>
+                    <span>Ich buche dieses Ticket verbindlich. Meinen Wunschtermin wähle ich direkt im Anschluss oder später mit dem Buchungscode.</span>
                   </label>
                   <button type="submit" class="btn btn--clay" style="width: 100%;">
                     Verbindlich buchen &amp; Code erhalten
@@ -1013,8 +1018,8 @@
                   <p style="font-size: 0.78rem; color: var(--ink-muted); margin: 0;">
                     Umbuchung bis 24 Stunden vor Termin kostenfrei. Hinweis: Entwurf ohne echte Zahlungsabbuchung.
                   </p>
-                </div>
-              </form>
+                </form>
+              </div>
             </aside>
           </div>
         </div>
