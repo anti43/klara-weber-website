@@ -11,7 +11,6 @@ Interaktiver, vollständig responsiver Website-Entwurf (HTML5, Vanilla CSS, Vani
 
 ## Nächste Schritte zur Personalisierung
 Suche in `index.html` nach den letzten Platzhaltern und ergänze deine echten Angaben:
-- `[Deine Region]` (Einsatzgebiet für Walk & Talk & aufsuchende Beratung)
-- `kontakt@klara-weber.de` und `+49 (0) 170 000 0000`
+- `kontakt@klara-weber.de` und `+49 (0) 170 000 0000` (Region ist bereits auf **Trier & Umgebung** eingestellt)
 - Beispielbilder in `assets/images/` bei Bedarf gegen eigene Porträt- und Naturaufnahmen austauschen.
 - Für produktiven Formularversand (z. B. via Formspree, Web3Forms oder eigenes Backend) und Cal.com/Calendly-Einbettung lässt sich der Kontaktbereich direkt anbinden.
