@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Wurzelraum — Client-Side Navigation, Booking Modal & Form Interactions
+   Klara Weber — Client-Side Navigation, Booking Modal & Form Interactions
    ========================================================================== */
 
 (function () {

@@ -1,4 +1,4 @@
-# Website-Entwurf: Systemische Beratung, Achtsamkeit & Natur-Resilienz
+# Klara Weber — Website-Entwurf (Systemische Beratung, Achtsamkeit & Natur-Resilienz)
 
 Interaktiver, vollständig responsiver Website-Entwurf (HTML5, Vanilla CSS, Vanilla JS) für ganzheitliche systemische & psychologische Beratung in der Natur, Mama-Sprechstunde, Gründerinnen-Begleitung und Natur-Resilienztrainings für Unternehmen.
 
@@ -10,9 +10,8 @@ Interaktiver, vollständig responsiver Website-Entwurf (HTML5, Vanilla CSS, Vani
 5. **Kontakt** (`#kontakt`) – Direkte Terminbuchung (Kennenlerngespräch-Modal) & Kontaktformular mit Themen-Vorauswahl.
 
 ## Nächste Schritte zur Personalisierung
-Suche in `index.html` nach den markierten Platzhaltern und ersetze sie mit deinen echten Daten:
-- `[Dein Name]` / `Wurzelraum` (Markenname)
-- `[Deine Region]`
-- `kontakt@deine-domain.de` und `+49 ...`
-- Fotos in `assets/images/` jederzeit gegen eigene Porträt- und Naturaufnahmen austauschen.
-- Für produktiven Formularversand (z. B. via Formspree, Web3Forms oder eigenes Backend) und Cal.com/Calendly-Einbettung lässt sich der Kontaktbereich in wenigen Minuten anbinden.
+Suche in `index.html` nach den letzten Platzhaltern und ergänze deine echten Angaben:
+- `[Deine Region]` (Einsatzgebiet für Walk & Talk & aufsuchende Beratung)
+- `kontakt@klara-weber.de` und `+49 (0) 170 000 0000`
+- Beispielbilder in `assets/images/` bei Bedarf gegen eigene Porträt- und Naturaufnahmen austauschen.
+- Für produktiven Formularversand (z. B. via Formspree, Web3Forms oder eigenes Backend) und Cal.com/Calendly-Einbettung lässt sich der Kontaktbereich direkt anbinden.
