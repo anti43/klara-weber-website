@@ -11,55 +11,41 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- ================= HEADER ================= -->
+  <!-- ================= MASTHEAD / HEADER ================= -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="#start" class="brand-logo" data-page-target="start" aria-label="Startseite Klara Weber">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22V8" />
-            <path d="M12 8C12 4.5 15 2.5 19 3C18.5 7 16 9.5 12 10" />
-            <path d="M12 12C12 8.5 9 6.5 5 7C5.5 11 8 13.5 12 14" />
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">Klara Weber</span>
-          <span class="brand-sub">Beratung · Natur · Resilienz</span>
-        </span>
+    <div class="wrap header-bar">
+      <a href="#start" class="wordmark" data-page-target="start" aria-label="Startseite Klara Weber">
+        <span class="wordmark-name">Klara Weber</span>
+        <span class="wordmark-sub">Beratung · Natur · Resilienz · Trier</span>
       </a>
 
       <nav class="main-nav" aria-label="Hauptnavigation">
-        <button type="button" class="nav-link is-active" data-page-target="start">Startseite</button>
+        <button type="button" class="nav-link is-active" data-page-target="start">Start</button>
         <button type="button" class="nav-link" data-page-target="einzelberatung">Einzelberatung</button>
         <button type="button" class="nav-link" data-page-target="gruppen">Gruppen &amp; Firmen</button>
         <button type="button" class="nav-link" data-page-target="ueber-mich">Über mich</button>
         <button type="button" class="nav-link" data-page-target="kontakt">Kontakt</button>
       </nav>
 
-      <div class="header-actions">
-        <button type="button" class="btn btn--primary btn--sm header-cta-desktop" data-open-booking>
+      <div class="header-right">
+        <button type="button" class="btn btn--clay btn--sm header-cta-desktop" data-open-booking>
           Kennenlerngespräch
         </button>
         <button type="button" id="menuToggle" class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="4" y1="7" x2="20" y2="7" />
-            <line x1="4" y1="12" x2="20" y2="12" />
-            <line x1="4" y1="17" x2="20" y2="17" />
-          </svg>
+          Menü
         </button>
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <div id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
-      <div class="mobile-nav-links">
-        <button type="button" class="nav-link is-active" data-page-target="start">Startseite</button>
+      <div class="mobile-nav-list">
+        <button type="button" class="nav-link is-active" data-page-target="start">Start</button>
         <button type="button" class="nav-link" data-page-target="einzelberatung">Einzelberatung &amp; Mama-Sprechstunde</button>
         <button type="button" class="nav-link" data-page-target="gruppen">Gruppen &amp; Firmen</button>
         <button type="button" class="nav-link" data-page-target="ueber-mich">Über mich</button>
         <button type="button" class="nav-link" data-page-target="kontakt">Kontakt</button>
       </div>
-      <button type="button" class="btn btn--primary" style="width: 100%;" data-open-booking>
+      <button type="button" class="btn btn--clay" style="width: 100%;" data-open-booking>
         Kostenloses Kennenlerngespräch
       </button>
     </div>
@@ -70,213 +56,228 @@
     <!-- SEITE 1: STARTSEITE                                                 -->
     <!-- =================================================================== -->
     <section id="page-start" class="page-view is-active" aria-label="Startseite">
-      <!-- Hero -->
-      <div class="hero-home">
-        <div class="container hero-grid">
-          <div>
-            <span class="eyebrow">Systemische Beratung · Natur-Resilienz · Achtsamkeit</span>
-            <h1>Zurück in deine Kraft – verwurzelt, klar und im Einklang mit deinem Leben.</h1>
-            <p class="lead">
-              Systemische und psychologische Beratung in der Natur, stärkende Räume für Mütter und Gründerinnen sowie Achtsamkeits- und Natur-Resilienztrainings für Unternehmen. Fundiert, lebensnah und ohne Leistungsdruck.
-            </p>
-            <div class="hero-actions">
-              <button type="button" class="btn btn--primary" data-open-booking>
-                Kostenloses Kennenlerngespräch vereinbaren
-              </button>
-              <button type="button" class="btn btn--outline" data-scroll-only="start-angebote">
-                Angebote entdecken &rarr;
-              </button>
+      <!-- Asymmetric Editorial Hero -->
+      <div class="hero-editorial">
+        <div class="wrap">
+          <div class="hero-top">
+            <div class="hero-headline-wrap">
+              <span class="kicker">Systemische Beratung &amp; Natur-Resilienz in Trier</span>
+              <h1>Zurück in deine Kraft – verwurzelt, klar und im Einklang mit deinem Leben.</h1>
             </div>
-            <div class="hero-trust">
-              <span>Systemische Beraterin (SGST)</span>
-              <span>Sozialarbeiterin (B.A.)</span>
-              <span>Natur- &amp; Resilienztrainerin</span>
-              <span>4-fache Mutter</span>
+            <div class="hero-intro-col">
+              <p class="intro-lead">
+                Einzelberatung beim gemeinsamen Gehen in der Natur, eine ehrliche Mama-Sprechstunde, stärkende Kreise für Mütter und Gründerinnen sowie Natur-Resilienztrainings für Teams und Unternehmen.
+              </p>
+              <div class="hero-actions">
+                <button type="button" class="btn btn--clay" data-open-booking>
+                  Kennenlerngespräch vereinbaren
+                </button>
+                <button type="button" class="link-underline" data-scroll-only="start-angebote">
+                  Zu den Angeboten &rarr;
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="hero-media">
-            <div class="editorial-frame">
-              <img src="assets/images/hero-walk-and-talk.jpg" alt="Zwei Frauen im vertrauten Walk-and-Talk-Gespräch auf einem sonnigen Waldweg" />
-            </div>
-            <div class="media-caption-card">
-              <strong>Walk &amp; Talk · Online · In Gruppen</strong>
-              <span>Begleitung unter freiem Himmel in Trier &amp; Umgebung, aufsuchend bei Bedarf oder flexibel online.</span>
-            </div>
+          <div class="hero-visual-spread">
+            <figure class="photo-figure">
+              <div class="photo-frame">
+                <img src="assets/images/hero-walk-and-talk.jpg" alt="Zwei Frauen im vertrauten Walk-and-Talk-Gespräch auf einem Waldweg" />
+              </div>
+              <figcaption class="photo-caption">
+                Walk &amp; Talk im Freien — nebeneinander zu gehen nimmt den Druck aus dem Gespräch und bringt Gedanken sanft in Bewegung.
+              </figcaption>
+            </figure>
+
+            <aside class="hero-side-note">
+              <div class="side-note-block">
+                <span class="side-note-label">Wo wir uns begegnen</span>
+                <p class="side-note-text">Draußen in Trier &amp; Umgebung, aufsuchend bei Bedarf oder ganz flexibel online.</p>
+              </div>
+              <div class="side-note-block">
+                <span class="side-note-label">Fachliches Fundament</span>
+                <p class="side-note-text">Sozialarbeiterin (B.A.), Systemische Beraterin (SGST), Psychologische Beraterin, Natur- &amp; Waldpädagogin, Gesundheits- und Krankenpflegerin.</p>
+              </div>
+              <div class="side-note-block" style="padding-bottom: 0;">
+                <span class="side-note-label">Mitten im Leben</span>
+                <p class="side-note-text">Angestellte Beraterin in einem Frauenfachverband und 4-fache Mutter.</p>
+              </div>
+            </aside>
           </div>
         </div>
       </div>
 
-      <!-- Resonanz & Nutzen -->
-      <div class="section section--sand">
-        <div class="container">
-          <div class="section-header">
-            <span class="eyebrow">Ankommen &amp; Durchatmen</span>
+      <!-- Haltung / Resonanz -->
+      <div class="band band--linen">
+        <div class="wrap editorial-two-col">
+          <div>
+            <span class="kicker">Ankommen &amp; Durchatmen</span>
             <h2>Wenn der Alltag laut wird, verliert sich manchmal die eigene Stimme.</h2>
-            <p class="lead">
-              Zwischen Familie, Beruf, eigenen Ansprüchen und ständiger Erreichbarkeit bleibt oft kaum Raum zum Durchatmen. In meiner Arbeit verbinde ich fundierte systemische und psychologische Beratung mit der regulierenden Kraft der Natur – damit du wieder klar siehst und Schritte gehst, die wirklich zu deinem Leben passen.
-            </p>
-          </div>
-
-          <div class="grid-3">
-            <article class="value-card">
-              <span class="value-num">01</span>
-              <h3>Erdend &amp; klärend</h3>
-              <p>Bewegung im Grünen beruhigt dein Nervensystem, löst gedankliche Knoten und eröffnet neue Perspektiven jenseits enger Räume.</p>
-            </article>
-            <article class="value-card">
-              <span class="value-num">02</span>
-              <h3>Fachlich fundiert &amp; lebensnah</h3>
-              <p>Systemische und psychologische Kompetenz, Erfahrung aus dem Gesundheits- und Frauenfachbereich sowie echte 4-fach-Mama-Realität.</p>
-            </article>
-            <article class="value-card">
-              <span class="value-num">03</span>
-              <h3>Individuell &amp; flexibel</h3>
-              <p>Ob beim Walk &amp; Talk im Wald, aufsuchend bei dir zu Hause, online in der Mama-Sprechstunde oder in stärkenden Gruppen &amp; Teams.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-
-      <!-- Angebotsübersicht -->
-      <div id="start-angebote" class="section">
-        <div class="container">
-          <div class="section-header">
-            <span class="eyebrow">Kernangebote</span>
-            <h2>Räume für deine Entwicklung – so individuell wie dein Weg</h2>
-            <p class="lead">Finde das Format, das dich, deine Familie, dein Business oder dein Team gerade am besten unterstützt.</p>
-          </div>
-
-          <div class="offers-grid">
-            <article class="offer-card">
-              <div>
-                <div class="offer-tag">1:1 Begleitung · Natur &amp; aufsuchend</div>
-                <h3>Systemische Einzelberatung (Walk &amp; Talk)</h3>
-                <p>Persönliche systemische und psychologische Begleitung in der Natur – Schritt für Schritt zu Klarheit, Grenzen und innerer Stärke. Bei Bedarf auch aufsuchend.</p>
-              </div>
-              <button type="button" class="text-link" data-page-target="einzelberatung" data-scroll-to="walk-and-talk">
-                Mehr erfahren <span>&rarr;</span>
-              </button>
-            </article>
-
-            <article class="offer-card">
-              <div>
-                <div class="offer-tag">Für Mütter · Auch online</div>
-                <h3>Mama-Sprechstunde</h3>
-                <p>Ein ehrlicher, geschützter Raum für Mental Load, Überforderung, Rollenfragen und neue Balance – ganz unkompliziert online oder beim Spaziergang.</p>
-              </div>
-              <button type="button" class="text-link" data-page-target="einzelberatung" data-scroll-to="mama-sprechstunde">
-                Zur Mama-Sprechstunde <span>&rarr;</span>
-              </button>
-            </article>
-
-            <article class="offer-card">
-              <div>
-                <div class="offer-tag">Für Gründerinnen</div>
-                <h3>Business Soul Circle</h3>
-                <p>Ehrlicher Austausch auf Augenhöhe, Resilienz und nachhaltiges Wachstum für Frauen, die ihr Business im Einklang mit sich selbst aufbauen möchten.</p>
-              </div>
-              <button type="button" class="text-link" data-page-target="gruppen" data-scroll-to="business-soul-circle">
-                Circle entdecken <span>&rarr;</span>
-              </button>
-            </article>
-
-            <article class="offer-card offer-card--wide">
-              <div>
-                <div class="offer-tag">Ziel- &amp; Visionsarbeit für Mütter</div>
-                <h3>Mama-(T)Räume</h3>
-                <p>Wieder spüren, wer du neben dem Mama-Sein bist: Ein kreativer, erdender Gruppenraum für deine eigenen Wünsche, Werte und greifbaren Lebensziele.</p>
-              </div>
-              <button type="button" class="text-link" data-page-target="gruppen" data-scroll-to="mama-traeume">
-                Mehr zu Mama-(T)Räume <span>&rarr;</span>
-              </button>
-            </article>
-
-            <article class="offer-card offer-card--wide">
-              <div>
-                <div class="offer-tag">Für Unternehmen, Teams &amp; Gruppen</div>
-                <h3>Achtsamkeits- &amp; Natur-Resilienztrainings</h3>
-                <p>Praxisnahe Stressprävention, mentale Widerstandskraft und nachhaltige Teamkultur – erfahrbar in der Natur, ergänzt durch Erlebnis-, Wildkräuter- und Gesundheitsimpulse.</p>
-              </div>
-              <button type="button" class="text-link" data-page-target="gruppen" data-scroll-to="unternehmen">
-                Angebote für Firmen &amp; Gruppen <span>&rarr;</span>
-              </button>
-            </article>
-          </div>
-        </div>
-      </div>
-
-      <!-- Über mich Teaser -->
-      <div class="section section--sage">
-        <div class="container split-layout">
-          <div class="editorial-frame editorial-frame--portrait">
-            <img src="assets/images/portrait-beraterin.jpg" alt="Sympathisches Porträt der Beraterin im Freien auf einer sonnigen Waldlichtung" />
           </div>
           <div>
-            <span class="eyebrow">Über mich</span>
-            <h2>Wo fundierte Fachkompetenz auf echtes Leben trifft.</h2>
-            <p>
-              Hallo, ich bin <strong>Klara Weber</strong>. Als <strong>4-fache Mutter</strong> weiß ich aus eigener Erfahrung, wie fordernd der Spagat zwischen Fürsorge, Verantwortung und den eigenen Träumen sein kann.
+            <p class="intro-lead">
+              Zwischen Familie, Beruf, eigenen Ansprüchen und ständiger Erreichbarkeit bleibt oft kaum Platz für echte Fragen: <em>Was tut mir eigentlich gut? Wo liegen meine Grenzen? Wie gehe ich weiter, ohne auszubrennen?</em>
             </p>
             <p>
-              Gleichzeitig bringe ich ein tiefes fachliches Fundament mit: als <strong>Sozialarbeiterin (B.A.)</strong>, <strong>Systemische Beraterin (SGST)</strong>, <strong>Psychologische Beraterin</strong>, <strong>Gesundheits- und Krankenpflegerin</strong> sowie <strong>Natur-, Wald- und Achtsamkeitspädagogin</strong>. In meiner Arbeit als angestellte Beraterin in einem Frauenfachverband begleite ich täglich Frauen in herausfordernden Lebensphasen.
+              In meiner Arbeit verbinde ich fundierte systemische und psychologische Beratung mit der regulierenden Kraft der Natur. Ohne Druck, ohne fertige Schablonen – dafür mit wachem Blick für das, was wirklich zu deinem Alltag passt.
             </p>
-            <div class="credential-row">
-              <span class="credential-chip">Systemische Beraterin (SGST)</span>
-              <span class="credential-chip">Psychologische Beraterin</span>
-              <span class="credential-chip">Natur- &amp; Waldpädagogik</span>
-              <span class="credential-chip">Wildkräuter &amp; Adaptogene</span>
-              <span class="credential-chip">Nachhaltigkeitsmentorin</span>
+
+            <div class="principles-list">
+              <div class="principle-row">
+                <span class="principle-title">In Bewegung klären</span>
+                <p>Draußen beruhigt sich das Nervensystem. Gedanken sortieren sich leichter, wenn kein Schreibtisch zwischen uns steht.</p>
+              </div>
+              <div class="principle-row">
+                <span class="principle-title">Fundiert &amp; echt</span>
+                <p>Methodische Sicherheit aus Systemik, Sozialarbeit und Pflege – geerdet durch das echte Leben mit vier Kindern.</p>
+              </div>
+              <div class="principle-row">
+                <span class="principle-title">Ganzheitlicher Blick</span>
+                <p>Von persönlichen Lebensfragen über Wildkräuter &amp; Adaptogene bis hin zu nachhaltiger Team- und Unternehmenskultur.</p>
+              </div>
             </div>
-            <button type="button" class="btn btn--forest" data-page-target="ueber-mich">
+          </div>
+        </div>
+      </div>
+
+      <!-- Angebots-Verzeichnis (Editorial Ledger statt Karten-Grid) -->
+      <div id="start-angebote" class="band">
+        <div class="wrap">
+          <div class="editorial-two-col" style="align-items: end;">
+            <div>
+              <span class="kicker">Angebote im Überblick</span>
+              <h2 style="margin-bottom: 0;">Fünf Wege, die dich oder dein Team stärken</h2>
+            </div>
+            <p style="margin-bottom: 4px;">
+              Ob im persönlichen 1:1-Gespräch, unter Gleichgesinnten oder mit dem gesamten Team – wähle das Format, das sich gerade stimmig anfühlt.
+            </p>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger-row">
+              <span class="ledger-meta">01 · Einzelbegleitung</span>
+              <h3 class="ledger-title">Systemische Einzelberatung (Walk &amp; Talk)</h3>
+              <p class="ledger-desc">Psychologische &amp; systemische Begleitung unter freiem Himmel in Trier &amp; Umgebung – bei Bedarf auch aufsuchend.</p>
+              <button type="button" class="link-underline" data-page-target="einzelberatung" data-scroll-to="walk-and-talk">Ansehen &rarr;</button>
+            </div>
+
+            <div class="ledger-row">
+              <span class="ledger-meta">02 · Für Mütter</span>
+              <h3 class="ledger-title">Mama-Sprechstunde (auch online)</h3>
+              <p class="ledger-desc">Ein ehrlicher, wertfreier Raum für Mental Load, Überforderung, Rollenkonflikte und neue Balance im Familienalltag.</p>
+              <button type="button" class="link-underline" data-page-target="einzelberatung" data-scroll-to="mama-sprechstunde">Ansehen &rarr;</button>
+            </div>
+
+            <div class="ledger-row">
+              <span class="ledger-meta">03 · Gründerinnen</span>
+              <h3 class="ledger-title">Business Soul Circle</h3>
+              <p class="ledger-desc">Austausch auf Augenhöhe, innere Stabilität und nachhaltiges Gründen – ohne Ausbrennen und ohne Vergleichsdruck.</p>
+              <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="business-soul-circle">Ansehen &rarr;</button>
+            </div>
+
+            <div class="ledger-row">
+              <span class="ledger-meta">04 · Visionsarbeit</span>
+              <h3 class="ledger-title">Mama-(T)Räume</h3>
+              <p class="ledger-desc">Ziel- und Visionsarbeit für Mütter: Wieder spüren, wer du neben dem Alltag bist und wohin dein Weg gehen darf.</p>
+              <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="mama-traeume">Ansehen &rarr;</button>
+            </div>
+
+            <div class="ledger-row">
+              <span class="ledger-meta">05 · Gruppen &amp; Firmen</span>
+              <h3 class="ledger-title">Achtsamkeits- &amp; Natur-Resilienztrainings</h3>
+              <p class="ledger-desc">Praxisnahe Stressprävention, Teamstärkung und nachhaltige Gesundheitsimpulse draußen in der Natur für Unternehmen.</p>
+              <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="unternehmen">Ansehen &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Persönlicher Brief / Über mich Teaser -->
+      <div class="band band--sage">
+        <div class="wrap letter-grid">
+          <figure class="photo-figure">
+            <div class="photo-frame photo-frame--portrait">
+              <img src="assets/images/portrait-beraterin.jpg" alt="Porträt von Klara Weber im Freien" />
+            </div>
+            <figcaption class="photo-caption">Klara Weber — Beraterin, Naturpädagogin &amp; 4-fache Mutter.</figcaption>
+          </figure>
+
+          <div>
+            <span class="kicker">Ein paar Worte zu mir</span>
+            <h2>Wo Fachkompetenz auf echtes Leben trifft.</h2>
+            <p>
+              Hallo, ich bin <strong>Klara Weber</strong>. Ich weiß nicht nur aus Lehrbüchern, wie fordernd das Leben zwischen Fürsorge, Beruf und eigenen Wünschen sein kann – als <strong>4-fache Mutter</strong> erlebe ich diesen Spagat jeden Tag selbst.
+            </p>
+            <p>
+              In meiner Arbeit verbinde ich meine akademische und beraterische Erfahrung – unter anderem als angestellte Beraterin in einem Frauenfachverband – mit meiner tiefen Verwurzelung in der Natur-, Wald-, Erlebnis- und Wildkräuterpädagogik. Bei mir geht es nicht um Perfektion, sondern um echte, tragfähige Entlastung.
+            </p>
+
+            <!-- Handgezeichnete Signatur -->
+            <div class="signature-svg" aria-hidden="true">
+              <svg width="142" height="38" viewBox="0 0 160 44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 32 C14 20, 16 12, 18 7 M16 21 C23 15, 29 11, 34 8 M17 20 C22 25, 27 31, 33 33" />
+                <path d="M40 31 C42 22, 44 14, 46 8 C45 19, 44 27, 47 32 C49 32, 52 29, 54 25" />
+                <path d="M64 23 C58 21, 54 26, 56 30 C58 33, 63 30, 65 25 C65 28, 66 31, 69 31" />
+                <path d="M74 31 C75 26, 77 22, 79 21 C81 20, 84 22, 85 24" />
+                <path d="M97 23 C91 21, 87 26, 89 30 C91 33, 96 30, 98 25 C98 28, 100 31, 104 30 C112 28, 126 25, 144 25" />
+              </svg>
+            </div>
+
+            <button type="button" class="btn btn--moss" data-page-target="ueber-mich">
               Mehr über mich &amp; meinen Weg
             </button>
-          </div>
-        </div>
-      </div>
 
-      <!-- 3 Schritte -->
-      <div class="section">
-        <div class="container">
-          <div class="section-header">
-            <span class="eyebrow">So starten wir</span>
-            <h2>In drei einfachen Schritten zu mehr Leichtigkeit</h2>
-          </div>
-          <div class="steps-grid">
-            <div class="step-item">
-              <span class="step-badge">Schritt 01</span>
-              <h3>Unverbindlich kennenlernen</h3>
-              <p>Buche dir ein kostenfreies 15–20-minütiges Kennenlerngespräch per Telefon oder Video und erzähle mir, was dich gerade bewegt.</p>
-            </div>
-            <div class="step-item">
-              <span class="step-badge">Schritt 02</span>
-              <h3>Passendes Format wählen</h3>
-              <p>Gemeinsam schauen wir ganz entspannt, ob Walk &amp; Talk, die Mama-Sprechstunde, eine Gruppe oder ein Team-Training ideal passt.</p>
-            </div>
-            <div class="step-item">
-              <span class="step-badge">Schritt 03</span>
-              <h3>Nachhaltig ins Tun kommen</h3>
-              <p>Du erhältst klare, alltagstaugliche Impulse und Begleitung in deinem Tempo – ohne Druck, aber mit echter spürbarer Wirkung.</p>
+            <div class="vita-inline">
+              Sozialarbeiterin (B.A.) · Systemische Beraterin (SGST) · Psychologische Beraterin · Gesundheits- &amp; Krankenpflegerin · Natur-, Wald- &amp; Wildkräuterpädagogin · Nachhaltigkeitsmentorin
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Abschluss CTA -->
-      <div class="section section--forest section--compact">
-        <div class="container section-header section-header--center" style="margin-bottom: 0;">
-          <span class="eyebrow">Erster Schritt</span>
-          <h2>Bereit, wieder bei dir anzukommen?</h2>
-          <p class="lead">
-            Du musst noch nicht alle Antworten kennen – ein erstes Gespräch genügt, um gemeinsam hinzuschauen. Ich freue mich auf dich.
-          </p>
-          <div class="hero-actions" style="justify-content: center;">
-            <button type="button" class="btn btn--primary" data-open-booking>
-              Kostenloses Kennenlerngespräch vereinbaren
-            </button>
-            <button type="button" class="btn btn--ghost-light" data-page-target="kontakt">
-              Nachricht schreiben
-            </button>
+      <!-- So starten wir -->
+      <div class="band">
+        <div class="wrap">
+          <div class="botanical-divider" aria-hidden="true" style="margin-bottom: 42px;">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+              <path d="M14 25V6" />
+              <path d="M14 14C10 13 8 10 8 7C11 7 13 10 14 13" />
+              <path d="M14 18C18 17 20 14 20 11C17 11 15 14 14 17" />
+              <path d="M14 8C14 5 15.5 3.5 17 3" />
+            </svg>
+          </div>
+
+          <span class="kicker">Ohne Hürden starten</span>
+          <h2>Wie wir zusammenfinden</h2>
+          <div class="steps-strip">
+            <div class="step-col">
+              <span class="step-roman">I. Kennenlernen</span>
+              <p>Wir sprechen 15–20 Minuten kostenlos und unverbindlich am Telefon oder per Video. Du erzählst in Ruhe, was dich bewegt.</p>
+            </div>
+            <div class="step-col">
+              <span class="step-roman">II. Format wählen</span>
+              <p>Gemeinsam schauen wir, ob ein Spaziergang im Freien, die Online-Mama-Sprechstunde, eine Gruppe oder ein Firmenformat passt.</p>
+            </div>
+            <div class="step-col">
+              <span class="step-roman">III. Losgehen</span>
+              <p>Schritt für Schritt arbeiten wir an deinen Themen – bodenständig, geschützt und so, dass du es im Alltag wirklich spürst.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ruhiger Abschluss -->
+      <div class="band band--moss">
+        <div class="wrap editorial-two-col" style="align-items: center;">
+          <div>
+            <span class="kicker">Ein erster Schritt genügt</span>
+            <h2 style="margin-bottom: 0;">Lass uns unverbindlich ins Gespräch kommen.</h2>
+          </div>
+          <div>
+            <p>Du musst noch nicht genau wissen, welches Format das richtige ist. Schreib mir einfach ein paar Zeilen oder reserviere dir direkt einen kurzen Termin zum Kennenlernen.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn--clay" data-open-booking>Kennenlerngespräch vereinbaren</button>
+              <button type="button" class="btn btn--line-light" data-page-target="kontakt">Nachricht schreiben</button>
+            </div>
           </div>
         </div>
       </div>
@@ -286,175 +287,158 @@
     <!-- SEITE 2: EINZELBERATUNG & MAMA-SPRECHSTUNDE                         -->
     <!-- =================================================================== -->
     <section id="page-einzelberatung" class="page-view" aria-label="Einzelberatung und Mama-Sprechstunde">
-      <div class="subpage-hero">
-        <div class="container">
-          <span class="eyebrow">1:1 Begleitung</span>
-          <h1>Raum für dich – in Bewegung, im Gespräch und mitten im Leben.</h1>
-          <p class="lead">
-            Ob beim gemeinsamen Gehen in der Natur, aufsuchend in deinem vertrauten Umfeld oder flexibel online: Hier findest du professionelle systemische und psychologische Begleitung auf Augenhöhe.
-          </p>
-          <div class="jump-pills">
-            <button type="button" class="jump-pill" data-scroll-only="walk-and-talk">Walk &amp; Talk Einzelberatung</button>
-            <button type="button" class="jump-pill" data-scroll-only="mama-sprechstunde">Mama-Sprechstunde (auch online)</button>
-            <button type="button" class="jump-pill" data-scroll-only="faq-einzel">Häufige Fragen</button>
+      <div class="subpage-head">
+        <div class="wrap">
+          <div class="subpage-head-grid">
+            <div>
+              <span class="kicker">Persönliche 1:1 Begleitung</span>
+              <h1 style="margin-bottom: 0;">Raum für dich – in Bewegung, im Gespräch und mitten im Leben.</h1>
+            </div>
+            <p class="intro-lead" style="margin-bottom: 0;">
+              Draußen beim Walk &amp; Talk in Trier &amp; Umgebung, aufsuchend bei Bedarf oder ganz flexibel online von zu Hause aus.
+            </p>
+          </div>
+          <div class="anchor-nav">
+            <button type="button" class="anchor-link" data-scroll-only="walk-and-talk">Walk &amp; Talk Einzelberatung</button>
+            <button type="button" class="anchor-link" data-scroll-only="mama-sprechstunde">Mama-Sprechstunde (auch online)</button>
+            <button type="button" class="anchor-link" data-scroll-only="faq-einzel">Häufige Fragen</button>
           </div>
         </div>
       </div>
 
-      <div class="section">
-        <div class="container">
-          <!-- Walk & Talk -->
-          <article id="walk-and-talk" class="service-block">
-            <div class="service-grid">
-              <div>
-                <span class="eyebrow">Systemische &amp; psychologische Einzelberatung</span>
-                <h2>Walk &amp; Talk – Wenn die Beine laufen, kommt der Kopf in Bewegung.</h2>
-                <p>
-                  Manchmal fühlen sich geschlossene Räume eng an – gerade dann, wenn innen ohnehin schon viel Druck herrscht. Beim <strong>Walk &amp; Talk</strong> verlegen wir deine Beratung nach draußen in die Natur. Nebeneinander zu gehen nimmt Druck aus dem Gespräch, reguliert dein Nervensystem und macht innere Prozesse buchstäblich begehbar.
-                </p>
-                <p>
-                  Und wenn es deine Lebenssituation gerade nicht erlaubt, mobil zu sein? <strong>Bei Bedarf komme ich im aufsuchenden Format auch direkt zu dir.</strong>
-                </p>
-                <h3>Wobei ich dich unterstütze</h3>
-                <ul class="check-list">
-                  <li>Innere Unruhe, Dauerstress und drohende Erschöpfung frühzeitig auffangen</li>
-                  <li>Klare Entscheidungen treffen bei beruflichen oder privaten Umbrüchen</li>
-                  <li>Alte Muster erkennen und eigene Grenzen liebevoll, aber deutlich setzen</li>
-                  <li>Selbstwert, Vertrauen und innere Stabilität nachhaltig stärken</li>
-                  <li>Konflikte in Familie, Partnerschaft oder Beruf aus neuer Perspektive betrachten</li>
-                </ul>
-                <p>
-                  Ich arbeite <strong>systemisch, ressourcenorientiert und ganzheitlich</strong>. Auf Wunsch fließen Achtsamkeitsübungen sowie Impulse zu natürlichen Stressbegleitern (Wildkräuter &amp; Adaptogene) mit ein.
-                </p>
-              </div>
-
-              <aside class="meta-box">
-                <h3>Rahmen &amp; Ablauf</h3>
-                <div class="meta-row">
-                  <span class="meta-label">Format</span>
-                  <span class="meta-value">Walk &amp; Talk in Trier &amp; Umgebung, aufsuchend nach Absprache oder online</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Dauer</span>
-                  <span class="meta-value">60 oder 90 Minuten</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Einstieg</span>
-                  <span class="meta-value">Kostenfreies Kennenlerngespräch (15–20 Min.)</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Vertraulichkeit</span>
-                  <span class="meta-value">100 % geschützter, wertfreier Rahmen</span>
-                </div>
-                <div style="margin-top: 22px; display: grid; gap: 10px;">
-                  <button type="button" class="btn btn--primary" data-page-target="kontakt" data-preset-topic="Systemische Einzelberatung (Walk & Talk / aufsuchend)">
-                    Walk &amp; Talk anfragen
-                  </button>
-                  <button type="button" class="btn btn--outline btn--sm" data-open-booking>
-                    Direkt Kennenlerngespräch buchen
-                  </button>
-                </div>
-              </aside>
+      <div class="wrap">
+        <!-- Dossier 1: Walk & Talk -->
+        <article id="walk-and-talk" class="dossier">
+          <div class="dossier-grid">
+            <div>
+              <span class="kicker">Systemische &amp; psychologische Einzelberatung</span>
+              <h2>Walk &amp; Talk – Wenn die Beine laufen, kommt der Kopf in Bewegung.</h2>
+              <p>
+                Manchmal fühlen sich geschlossene Räume eng an – besonders dann, wenn innen ohnehin schon viel Druck herrscht. Beim <strong>Walk &amp; Talk</strong> verlegen wir deine Beratung nach draußen in die Natur. Nebeneinander zu gehen nimmt den Druck aus dem Gespräch, reguliert das Nervensystem und macht innere Prozesse buchstäblich begehbar.
+              </p>
+              <p>
+                Und wenn es deine Lebenssituation gerade nicht erlaubt, mobil zu sein? <strong>Bei Bedarf komme ich im aufsuchenden Format auch zu dir.</strong>
+              </p>
+              <h3>Themen, bei denen ich dich begleite</h3>
+              <ul class="dash-list">
+                <li>Innere Unruhe, Dauerstress und drohende Erschöpfung frühzeitig auffangen</li>
+                <li>Klare Entscheidungen treffen bei beruflichen oder persönlichen Umbrüchen</li>
+                <li>Alte Muster erkennen und eigene Grenzen liebevoll, aber deutlich setzen</li>
+                <li>Selbstwert, Vertrauen und innere Stabilität nachhaltig stärken</li>
+                <li>Konflikte in Partnerschaft, Familie oder Beruf aus neuer Perspektive betrachten</li>
+              </ul>
+              <p>
+                Ich arbeite systemisch, ressourcenorientiert und ganzheitlich. Auf Wunsch fließen Achtsamkeitsübungen sowie Wissen über heimische Wildkräuter und Adaptogene als natürliche Stressbegleiter mit ein.
+              </p>
             </div>
-          </article>
 
-          <!-- Mama-Sprechstunde -->
-          <article id="mama-sprechstunde" class="service-block">
-            <div class="service-grid">
-              <div>
-                <span class="eyebrow">Für Mütter · Vor Ort &amp; Online</span>
-                <h2>Mama-Sprechstunde – Ehrlich durchatmen, ohne funktionieren zu müssen.</h2>
-                <p>
-                  Muttersein ist wunderschön – und manchmal unglaublich anstrengend. Zwischen Mental Load, wenig Schlaf, gut gemeinten Ratschlägen und dem Wunsch, allen gerecht zu werden, gerätst du selbst oft ganz ans Ende der Liste.
-                </p>
-                <p>
-                  In der <strong>Mama-Sprechstunde</strong> gibt es kein Richtig oder Falsch und keinen Perfektionsdruck. Alles darf da sein: Erschöpfung, Zweifel, Wut genauso wie Liebe. Und weil der Familienalltag selten starr planbar ist, findet die Sprechstunde <strong>ganz unkompliziert auch online</strong> statt – gern auch mit Baby auf dem Arm oder während des Mittagsschlafs.
-                </p>
-
-                <blockquote class="quote-callout">
-                  „Als 4-fache Mutter und systemische Beraterin kenne ich beide Seiten: das echte Familienchaos und die psychologischen Werkzeuge, die wirklich spürbare Entlastung bringen.“
-                </blockquote>
-
-                <h3>Typische Themen in der Mama-Sprechstunde</h3>
-                <ul class="check-list">
-                  <li>Dauererschöpfung, Überforderung &amp; das Gefühl, nur noch zu funktionieren</li>
-                  <li>Mental Load fair verteilen &amp; Schuldgefühle loslassen</li>
-                  <li>Eigene Identität zwischen Mama-Sein, Partnerschaft und Beruf wiederfinden</li>
-                  <li>Liebevoller Umgang mit starken Gefühlen – bei dir und deinen Kindern</li>
-                  <li>Beruflicher Wiedereinstieg oder Neuorientierung nach der Elternzeit</li>
-                </ul>
+            <aside class="dossier-margin">
+              <div class="margin-item">
+                <span class="margin-key">Ort &amp; Format</span>
+                <span class="margin-val">Walk &amp; Talk in Trier &amp; Umgebung, aufsuchend nach Absprache oder online</span>
               </div>
+              <div class="margin-item">
+                <span class="margin-key">Dauer</span>
+                <span class="margin-val">60 oder 90 Minuten</span>
+              </div>
+              <div class="margin-item">
+                <span class="margin-key">Erstgespräch</span>
+                <span class="margin-val">15–20 Min. kostenlos &amp; unverbindlich</span>
+              </div>
+              <div style="margin-top: 22px; display: grid; gap: 10px;">
+                <button type="button" class="btn btn--clay" data-page-target="kontakt" data-preset-topic="Systemische Einzelberatung (Walk & Talk / aufsuchend)">
+                  Walk &amp; Talk anfragen
+                </button>
+                <button type="button" class="btn btn--line btn--sm" data-open-booking>
+                  Direkt Kennenlerngespräch wählen
+                </button>
+              </div>
+            </aside>
+          </div>
+        </article>
 
-              <aside class="meta-box">
-                <h3>Rahmen &amp; Flexibilität</h3>
-                <div class="meta-row">
-                  <span class="meta-label">Format</span>
-                  <span class="meta-value">Online (Video/Telefon) oder Spaziergang (auch mit Kinderwagen)</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Dauer</span>
-                  <span class="meta-value">50–60 Minuten (Einzeltermin oder 3er-/5er-Begleitpaket)</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Für wen</span>
-                  <span class="meta-value">Mütter in jeder Familienphase – vom Babyalter bis zur Pubertät</span>
-                </div>
-                <div style="margin-top: 22px; display: grid; gap: 10px;">
-                  <button type="button" class="btn btn--primary" data-page-target="kontakt" data-preset-topic="Mama-Sprechstunde (vor Ort / online)">
-                    Mama-Sprechstunde anfragen
-                  </button>
-                  <button type="button" class="btn btn--outline btn--sm" data-open-booking>
-                    Kostenloses Vorgespräch wählen
-                  </button>
-                </div>
-              </aside>
+        <!-- Dossier 2: Mama-Sprechstunde -->
+        <article id="mama-sprechstunde" class="dossier">
+          <div class="dossier-grid">
+            <div>
+              <span class="kicker">Für Mütter · Vor Ort &amp; Online</span>
+              <h2>Mama-Sprechstunde – Ehrlich durchatmen, ohne funktionieren zu müssen.</h2>
+              <p>
+                Muttersein ist wunderschön – und manchmal verdammt anstrengend. Zwischen Mental Load, wenig Schlaf, widersprüchlichen Ratschlägen und dem Wunsch, allen gerecht zu werden, gerätst du selbst oft ganz ans Ende der Liste.
+              </p>
+              <p>
+                In der <strong>Mama-Sprechstunde</strong> gibt es kein Richtig oder Falsch und keinen Perfektionsdruck. Und weil der Familienalltag selten starr planbar ist, findet sie <strong>ganz unkompliziert auch online</strong> statt – gern mit Baby auf dem Arm oder während des Mittagsschlafs.
+              </p>
+
+              <blockquote class="editorial-quote">
+                „Als 4-fache Mutter und systemische Beraterin kenne ich beide Seiten: das echte Familienchaos und die Werkzeuge, die wirklich spürbare Entlastung bringen.“
+              </blockquote>
+
+              <h3>Womit Mütter häufig zu mir kommen</h3>
+              <ul class="dash-list">
+                <li>Dauererschöpfung, Überforderung &amp; das Gefühl, nur noch zu funktionieren</li>
+                <li>Mental Load gerechter verteilen &amp; ständige Schuldgefühle loslassen</li>
+                <li>Die eigene Identität zwischen Mama-Sein, Partnerschaft und Beruf wiederfinden</li>
+                <li>Umgang mit starken Gefühlen – bei dir selbst und bei deinen Kindern</li>
+                <li>Wiedereinstieg in den Beruf oder Neuorientierung nach der Elternzeit</li>
+              </ul>
             </div>
-          </article>
 
-          <!-- FAQ -->
-          <div id="faq-einzel" style="margin-top: 56px;">
-            <div class="section-header">
-              <span class="eyebrow">Gut zu wissen</span>
-              <h2>Häufige Fragen zur Einzelbegleitung</h2>
+            <aside class="dossier-margin">
+              <div class="margin-item">
+                <span class="margin-key">Format</span>
+                <span class="margin-val">Online (Video/Telefon) oder Spaziergang – auch mit Kinderwagen</span>
+              </div>
+              <div class="margin-item">
+                <span class="margin-key">Dauer</span>
+                <span class="margin-val">50–60 Minuten (Einzeltermin oder 3er-/5er-Paket)</span>
+              </div>
+              <div class="margin-item">
+                <span class="margin-key">Vertraulichkeit</span>
+                <span class="margin-val">Wertfreier, geschützter Raum</span>
+              </div>
+              <div style="margin-top: 22px; display: grid; gap: 10px;">
+                <button type="button" class="btn btn--clay" data-page-target="kontakt" data-preset-topic="Mama-Sprechstunde (vor Ort / online)">
+                  Mama-Sprechstunde anfragen
+                </button>
+                <button type="button" class="btn btn--line btn--sm" data-open-booking>
+                  Kostenloses Vorgespräch buchen
+                </button>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <!-- FAQ -->
+        <div id="faq-einzel" class="dossier">
+          <span class="kicker">Gut zu wissen</span>
+          <h2>Häufige Fragen</h2>
+          <div class="faq-wrap">
+            <div class="faq-item is-open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>Muss ich besonders sportlich für Walk &amp; Talk sein?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-content">
+                Nein, überhaupt nicht. Wir gehen ganz gemütlich in deinem Tempo – auf gut begehbaren Wegen, gern auch mit Pausen auf einer Bank oder mit Kinderwagen.
+              </div>
             </div>
-            <div class="faq-list">
-              <div class="faq-item is-open">
-                <button type="button" class="faq-trigger" aria-expanded="true">
-                  <span>Muss ich besonders sportlich für Walk &amp; Talk sein?</span>
-                  <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </button>
-                <div class="faq-content">
-                  Nein, überhaupt nicht. Wir gehen ganz entspannt in deinem Tempo – auf gut begehbaren Wegen, gern auch mit Pausen auf einer Bank oder sogar mit Kinderwagen.
-                </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Was passiert bei schlechtem Wetter oder wenn ein Kind krank wird?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-content">
+                Das Leben mit Familie lässt sich nicht immer durchplanen. Bei Unwetter oder Krankheit wechseln wir völlig unkompliziert auf ein Online-Gespräch oder finden kurzfristig einen neuen Termin.
               </div>
-
-              <div class="faq-item">
-                <button type="button" class="faq-trigger" aria-expanded="false">
-                  <span>Was passiert bei Regen oder wenn ein Kind krank wird?</span>
-                  <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </button>
-                <div class="faq-content">
-                  Das Leben mit Familie ist dynamisch. Bei starkem Unwetter oder wenn ein Kind kurzfristig zu Hause bleiben muss, wechseln wir völlig unkompliziert auf eine Online-Sitzung oder finden rasch einen Ausweichtermin.
-                </div>
-              </div>
-
-              <div class="faq-item">
-                <button type="button" class="faq-trigger" aria-expanded="false">
-                  <span>Wie grenzt sich die Beratung von einer Psychotherapie ab?</span>
-                  <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                </button>
-                <div class="faq-content">
-                  Systemische und psychologische Beratung dient der Prävention, Klärung und persönlichen Stärkung. Sie ersetzt keine ärztliche oder psychotherapeutische Behandlung bei psychischen Erkrankungen, kann aber sehr gut begleitend oder zur Überbrückung unterstützen.
-                </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Ersetzt die Beratung eine Psychotherapie?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-content">
+                Systemische und psychologische Beratung dient der Prävention, Klärung und persönlichen Stärkung. Sie ersetzt keine ärztliche oder psychotherapeutische Behandlung bei psychischen Erkrankungen, kann aber begleitend sehr gut unterstützen.
               </div>
             </div>
           </div>
@@ -466,154 +450,145 @@
     <!-- SEITE 3: GRUPPEN & FORMATE                                          -->
     <!-- =================================================================== -->
     <section id="page-gruppen" class="page-view" aria-label="Gruppen, Kreise und Firmenangebote">
-      <div class="subpage-hero">
-        <div class="container">
-          <span class="eyebrow">Gemeinsam wachsen</span>
-          <h1>Verbindung, die trägt – für Gründerinnen, Mütter und starke Teams.</h1>
-          <p class="lead">
-            Manche Schritte gehen sich gemeinsam leichter. Entdecke geschützte Gruppenformate für persönliches Wachstum sowie maßgeschneiderte Natur-Resilienztrainings für Unternehmen.
-          </p>
-          <div class="jump-pills">
-            <button type="button" class="jump-pill" data-scroll-only="business-soul-circle">Business Soul Circle</button>
-            <button type="button" class="jump-pill" data-scroll-only="mama-traeume">Mama-(T)Räume</button>
-            <button type="button" class="jump-pill" data-scroll-only="unternehmen">Für Unternehmen &amp; Teams</button>
+      <div class="subpage-head">
+        <div class="wrap">
+          <div class="subpage-head-grid">
+            <div>
+              <span class="kicker">Gemeinsam wachsen</span>
+              <h1 style="margin-bottom: 0;">Verbindung, die trägt – für Gründerinnen, Mütter und starke Teams.</h1>
+            </div>
+            <p class="intro-lead" style="margin-bottom: 0;">
+              Manche Schritte gehen sich in guter Gesellschaft leichter. Hier findest du meine Gruppenformate sowie maßgeschneiderte Natur-Resilienztrainings für Unternehmen.
+            </p>
+          </div>
+          <div class="anchor-nav">
+            <button type="button" class="anchor-link" data-scroll-only="business-soul-circle">Business Soul Circle</button>
+            <button type="button" class="anchor-link" data-scroll-only="mama-traeume">Mama-(T)Räume</button>
+            <button type="button" class="anchor-link" data-scroll-only="unternehmen">Für Unternehmen &amp; Teams</button>
           </div>
         </div>
       </div>
 
-      <div class="section">
-        <div class="container">
-          <!-- Business Soul Circle -->
-          <article id="business-soul-circle" class="service-block">
-            <div class="service-grid">
-              <div>
-                <span class="eyebrow">Für Gründerinnen &amp; Selbstständige</span>
-                <h2>Business Soul Circle – Erfolgreich gründen, ohne deine Seele unterwegs zu verlieren.</h2>
-                <p>
-                  Ein eigenes Business aufzubauen erfordert Mut, Klarheit und Ausdauer – und fühlt sich manchmal erstaunlich einsam an. Zwischen Marketing-Lärm, Selbstzweifeln und „Höher-schneller-weiter“-Parolen fehlt oft ein Ort für echte, ehrliche Gespräche.
-                </p>
-                <p>
-                  Der <strong>Business Soul Circle</strong> verbindet strategische Reflexion mit innerer Stabilität. In einer wertschätzenden Kleingruppe gleichgesinnter Gründerinnen stärken wir deine Resilienz, schärfen deine Positionierung von innen heraus und gestalten ein nachhaltiges Business, das wirklich zu dir und deinem Leben passt.
-                </p>
-                <ul class="check-list">
-                  <li>Ehrlicher Austausch auf Augenhöhe statt Vergleichs- und Konkurrenzdruck</li>
-                  <li>Systemische Reflexion zu Selbstführung, Grenzen, Sichtbarkeit &amp; Wertschätzung</li>
-                  <li>Impulse zu Achtsamkeit, Stressprävention und nachhaltigem Unternehmertum</li>
-                  <li>Ein tragfähiges Netzwerk von Frauen, die dich wirklich sehen und stärken</li>
-                </ul>
-              </div>
-              <aside class="meta-box">
-                <h3>Circle-Details</h3>
-                <div class="meta-row">
-                  <span class="meta-label">Zielgruppe</span>
-                  <span class="meta-value">Gründerinnen &amp; selbstständige Frauen</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Format</span>
-                  <span class="meta-value">Intime Kleingruppe (online &amp; Natur-Termine in Präsenz)</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Rhythmus</span>
-                  <span class="meta-value">Regelmäßige Circle-Treffen mit klarem Fokus &amp; Impuls</span>
-                </div>
-                <div style="margin-top: 22px;">
-                  <button type="button" class="btn btn--primary" style="width: 100%;" data-page-target="kontakt" data-preset-topic="Business Soul Circle für Gründerinnen">
-                    Infos &amp; nächsten Start anfragen
-                  </button>
-                </div>
-              </aside>
+      <div class="wrap">
+        <!-- Business Soul Circle -->
+        <article id="business-soul-circle" class="dossier">
+          <div class="dossier-grid">
+            <div>
+              <span class="kicker">Für Gründerinnen &amp; selbstständige Frauen</span>
+              <h2>Business Soul Circle – Erfolgreich gründen, ohne deine Seele unterwegs zu verlieren.</h2>
+              <p>
+                Ein eigenes Business aufzubauen erfordert Mut, Klarheit und Ausdauer – und fühlt sich manchmal erstaunlich einsam an. Zwischen Marketing-Druck, Zweifeln und „Höher-schneller-weiter“-Parolen fehlt oft ein Ort für echte, ehrliche Gespräche.
+              </p>
+              <p>
+                Der <strong>Business Soul Circle</strong> verbindet strategische Reflexion mit innerer Stabilität. In einer kleinen, vertrauensvollen Runde gleichgesinnter Gründerinnen stärken wir deine Resilienz, klären deine Ausrichtung von innen heraus und entwickeln Wege, die nachhaltig zu dir passen.
+              </p>
+              <ul class="dash-list">
+                <li>Ehrlicher Austausch auf Augenhöhe statt Vergleichs- und Konkurrenzdruck</li>
+                <li>Systemische Reflexion zu Selbstführung, Grenzen, Sichtbarkeit &amp; Wertschätzung</li>
+                <li>Impulse zu Achtsamkeit, Stressprävention und nachhaltigem Unternehmertum</li>
+                <li>Ein tragfähiges Netzwerk von Frauen, die dich wirklich sehen und stärken</li>
+              </ul>
             </div>
-          </article>
-
-          <!-- Mama-(T)Räume -->
-          <article id="mama-traeume" class="service-block">
-            <div class="service-grid">
-              <div>
-                <span class="eyebrow">Ziel- &amp; Visionsarbeit für Mütter</span>
-                <h2>Mama-(T)Räume – Erinnere dich daran, wer du neben dem Mama-Sein bist.</h2>
-                <p>
-                  Wann hast du das letzte Mal innegehalten und dich gefragt: <em>Was wünsche eigentlich ich mir für mein Leben? Wofür brenne ich? Wo möchte ich in einem Jahr stehen?</em>
-                </p>
-                <p>
-                  <strong>Mama-(T)Räume</strong> ist deine bewusste Auszeit vom Alltagsfunktionieren. In einer warmen Runde von Müttern schaffen wir Raum für deine persönlichen Träume, Werte und nächsten Lebensziele. Mit systemischen Methoden, sanften Naturimpulsen und kreativer Visionsarbeit holst du deine Wünsche zurück ins echte Leben.
-                </p>
-                <ul class="check-list">
-                  <li>Klarheit über deine eigenen Werte, Bedürfnisse und Herzensziele</li>
-                  <li>Konkrete, realistische nächste Schritte statt bloßer Wunschlisten</li>
-                  <li>Tiefes Durchatmen, Verbundenheit und Rückenwind unter Müttern</li>
-                  <li>Erdende Natur- und Achtsamkeitsimpulse, die lange nachwirken</li>
-                </ul>
+            <aside class="dossier-margin">
+              <div class="margin-item">
+                <span class="margin-key">Für wen</span>
+                <span class="margin-val">Gründerinnen &amp; selbstständige Frauen</span>
               </div>
-              <aside class="meta-box">
-                <h3>Format-Details</h3>
-                <div class="meta-row">
-                  <span class="meta-label">Zielgruppe</span>
-                  <span class="meta-value">Mütter, die wieder Raum für eigene Ziele &amp; Visionen suchen</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Format</span>
-                  <span class="meta-value">Workshop-Tag, mehrteilige Reihe oder Natur-Auszeit</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Atmosphäre</span>
-                  <span class="meta-value">Warm, inspirierend, bodenständig &amp; ohne Druck</span>
-                </div>
-                <div style="margin-top: 22px;">
-                  <button type="button" class="btn btn--primary" style="width: 100%;" data-page-target="kontakt" data-preset-topic="Mama-(T)Räume (Ziel- & Visionsarbeit)">
-                    Aktuelle Termine anfragen
-                  </button>
-                </div>
-              </aside>
-            </div>
-          </article>
-
-          <!-- Unternehmen & Teams (B2B) -->
-          <article id="unternehmen" class="service-block service-block--b2b">
-            <div class="service-grid">
-              <div>
-                <span class="eyebrow">Für Unternehmen, Teams &amp; Organisationen</span>
-                <h2>Achtsamkeits- &amp; Natur-Resilienztrainings – Gesunde Teams entstehen nicht im Konferenzraum.</h2>
-                <p>
-                  Hohe Arbeitsverdichtung, ständiger Wandel und wachsende psychische Belastungen fordern Mitarbeitende und Führungskräfte enorm. Doch klassische Stress-Seminare vor PowerPoint-Folien bleiben oft im Kopf stecken.
-                </p>
-                <p>
-                  Meine <strong>Achtsamkeits- und Natur-Resilienztrainings</strong> holen Teams raus aus dem Autopiloten und rein ins echte Erleben. Durch die Verbindung von <strong>systemischer Prozessbegleitung, Natur- und Waldpädagogik, erlebnisorientierten Übungen und fundierter Gesundheitskompetenz</strong> stärken wir mentale Widerstandskraft, Zusammenhalt und eine nachhaltige Arbeitskultur.
-                </p>
-                <h3>Mögliche Schwerpunkte &amp; Module</h3>
-                <ul class="check-list">
-                  <li><strong>Stressprävention &amp; Selbstregulation:</strong> Wie das Nervensystem unter Druck reagiert und wie kurze Natur- und Achtsamkeitsanker im Arbeitsalltag wirken.</li>
-                  <li><strong>Natur-Resilienz &amp; Wandelkompetenz:</strong> Die Natur als Resonanzraum für Veränderung, Lösungsorientierung und innere Stabilität nutzen.</li>
-                  <li><strong>Teamstärkung &amp; achtsame Kommunikation:</strong> Vertrauen vertiefen und gemeinsame Werte erlebbar machen (auf Wunsch mit erlebnis- oder tiergestützten Impulsen).</li>
-                  <li><strong>Ganzheitliche Gesundheitsimpulse:</strong> Praxisnahes Wissen zu Regeneration, Nachhaltigkeit sowie heimischen Wildkräutern und Adaptogenen als Stressbegleiter.</li>
-                </ul>
+              <div class="margin-item">
+                <span class="margin-key">Format</span>
+                <span class="margin-val">Intime Kleingruppe · online &amp; Natur-Treffen in Trier</span>
               </div>
+              <div style="margin-top: 22px;">
+                <button type="button" class="btn btn--clay" style="width: 100%;" data-page-target="kontakt" data-preset-topic="Business Soul Circle für Gründerinnen">
+                  Infos &amp; nächsten Start anfragen
+                </button>
+              </div>
+            </aside>
+          </div>
+        </article>
 
-              <aside class="meta-box">
-                <h3>Formate für Ihr Unternehmen</h3>
-                <div class="meta-row">
-                  <span class="meta-label">Impuls-Workshops</span>
-                  <span class="meta-value">Halbtags · Ideal für Gesundheitstage (BGM) oder Team-Kickoffs</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Natur-Teamtage</span>
-                  <span class="meta-value">Ganztags im Freien · Intensiv, verbindend &amp; praxisnah</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Begleitende Reihen</span>
-                  <span class="meta-value">Mehrteilige Resilienz-Programme für Teams &amp; Führungskräfte</span>
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Expertise</span>
-                  <span class="meta-value">Sozialarbeit, Systemik, Gesundheitswesen &amp; Naturpädagogik</span>
-                </div>
-                <div style="margin-top: 22px;">
-                  <button type="button" class="btn btn--primary" style="width: 100%;" data-page-target="kontakt" data-preset-topic="Achtsamkeits- & Natur-Resilienztraining für Firmen / Gruppen">
-                    Unverbindliches Konzept anfragen
-                  </button>
-                </div>
-              </aside>
+        <!-- Mama-(T)Räume -->
+        <article id="mama-traeume" class="dossier" style="border-bottom: none;">
+          <div class="dossier-grid">
+            <div>
+              <span class="kicker">Ziel- &amp; Visionsarbeit für Mütter</span>
+              <h2>Mama-(T)Räume – Erinnere dich daran, wer du neben dem Mama-Sein bist.</h2>
+              <p>
+                Wann hast du das letzte Mal innegehalten und dich gefragt: <em>Was wünsche eigentlich ich mir für mein Leben? Wofür brenne ich? Wo möchte ich in einem Jahr stehen?</em>
+              </p>
+              <p>
+                <strong>Mama-(T)Räume</strong> ist deine bewusste Auszeit vom Alltagsfunktionieren. Mit systemischen Methoden, sanften Naturimpulsen und kreativer Visionsarbeit holst du deine eigenen Wünsche zurück ins echte Leben – bodenständig, machbar und voller frischer Energie.
+              </p>
+              <ul class="dash-list">
+                <li>Klarheit über deine eigenen Werte, Bedürfnisse und Herzensziele</li>
+                <li>Konkrete, realistische nächste Schritte statt bloßer Wunschlisten</li>
+                <li>Tiefes Durchatmen, Verbundenheit und Rückenwind unter Müttern</li>
+                <li>Naturverbundene Impulse, die noch lange im Alltag nachwirken</li>
+              </ul>
             </div>
-          </article>
+            <aside class="dossier-margin">
+              <div class="margin-item">
+                <span class="margin-key">Für wen</span>
+                <span class="margin-val">Mütter, die wieder Raum für eigene Ziele &amp; Träume suchen</span>
+              </div>
+              <div class="margin-item">
+                <span class="margin-key">Format</span>
+                <span class="margin-val">Workshop-Tag, Reihe oder Natur-Auszeit</span>
+              </div>
+              <div style="margin-top: 22px;">
+                <button type="button" class="btn btn--clay" style="width: 100%;" data-page-target="kontakt" data-preset-topic="Mama-(T)Räume (Ziel- & Visionsarbeit)">
+                  Aktuelle Termine anfragen
+                </button>
+              </div>
+            </aside>
+          </div>
+        </article>
+      </div>
+
+      <!-- B2B Bereich als eigenständiges warmes Leinen-Band -->
+      <div id="unternehmen" class="band band--linen">
+        <div class="wrap dossier-grid">
+          <div>
+            <span class="kicker">Für Unternehmen, Teams &amp; Organisationen</span>
+            <h2>Achtsamkeits- &amp; Natur-Resilienztrainings – Gesunde Teams entstehen nicht im Konferenzraum.</h2>
+            <p>
+              Hohe Arbeitsverdichtung, ständiger Wandel und wachsende psychische Belastungen fordern Mitarbeitende und Führungskräfte enorm. Doch klassische Stress-Seminare vor PowerPoint-Folien bleiben oft im Kopf stecken.
+            </p>
+            <p>
+              Meine <strong>Achtsamkeits- und Natur-Resilienztrainings</strong> holen Teams raus aus dem Autopiloten und rein ins echte Erleben. Durch die Verbindung von <strong>systemischer Prozessbegleitung, Natur- und Waldpädagogik, erlebnisorientierten Übungen und fundierter Gesundheitskompetenz</strong> stärken wir mentale Widerstandskraft, Zusammenhalt und eine nachhaltige Arbeitskultur.
+            </p>
+            <h3>Schwerpunkte &amp; kombinierbare Module</h3>
+            <ul class="dash-list">
+              <li><strong>Stressprävention &amp; Selbstregulation:</strong> Wie das Nervensystem unter Druck reagiert und wie kurze Natur- und Achtsamkeitsanker im Arbeitsalltag wirken.</li>
+              <li><strong>Natur-Resilienz &amp; Wandelkompetenz:</strong> Die Natur als Resonanzraum für Veränderung, Lösungsorientierung und innere Stärke nutzen.</li>
+              <li><strong>Teamstärkung &amp; Kommunikation:</strong> Vertrauen vertiefen und gemeinsame Werte erlebbar machen (auf Wunsch mit erlebnis- oder tiergestützten Impulsen).</li>
+              <li><strong>Ganzheitliche Gesundheitsimpulse:</strong> Praxisnahes Wissen zu Regeneration, Nachhaltigkeit sowie heimischen Wildkräutern und Adaptogenen als Stressbegleiter.</li>
+            </ul>
+          </div>
+
+          <aside class="dossier-margin">
+            <div class="margin-item">
+              <span class="margin-key">Impuls-Workshops</span>
+              <span class="margin-val">Halbtags · Ideal für Gesundheitstage (BGM) oder Team-Kickoffs</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Natur-Teamtage</span>
+              <span class="margin-val">Ganztags im Freien · Intensiv, verbindend &amp; praxisnah</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Begleitende Reihen</span>
+              <span class="margin-val">Mehrteilige Resilienz-Programme für Teams &amp; Führungskräfte</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Region</span>
+              <span class="margin-val">Trier, Mosel, Eifel, Saarland, Luxemburg &amp; nach Absprache</span>
+            </div>
+            <div style="margin-top: 22px;">
+              <button type="button" class="btn btn--moss" style="width: 100%;" data-page-target="kontakt" data-preset-topic="Achtsamkeits- & Natur-Resilienztraining für Firmen / Gruppen">
+                Unverbindliches Konzept anfragen
+              </button>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -622,33 +597,38 @@
     <!-- SEITE 4: ÜBER MICH                                                  -->
     <!-- =================================================================== -->
     <section id="page-ueber-mich" class="page-view" aria-label="Über mich">
-      <div class="subpage-hero">
-        <div class="container">
-          <span class="eyebrow">Über mich</span>
-          <h1>Mit Herz, Verstand und festen Wurzeln an deiner Seite.</h1>
-          <p class="lead">
-            Ich glaube an Begleitung, die den ganzen Menschen sieht – fachlich tief fundiert, menschlich nahbar und verbunden mit der regulierenden Kraft der Natur.
+      <div class="subpage-head">
+        <div class="wrap subpage-head-grid">
+          <div>
+            <span class="kicker">Über Klara Weber</span>
+            <h1 style="margin-bottom: 0;">Mit Herz, Verstand und festen Wurzeln an deiner Seite.</h1>
+          </div>
+          <p class="intro-lead" style="margin-bottom: 0;">
+            Ich glaube an Begleitung, die den ganzen Menschen sieht – fachlich tief fundiert, menschlich nahbar und verbunden mit der Weisheit der Natur.
           </p>
         </div>
       </div>
 
-      <!-- Persönliche Geschichte -->
-      <div class="section">
-        <div class="container split-layout">
-          <div class="editorial-frame editorial-frame--portrait">
-            <img src="assets/images/portrait-beraterin.jpg" alt="Porträt der Beraterin draußen im warmen Nachmittagslicht" />
-          </div>
+      <div class="band">
+        <div class="wrap letter-grid">
+          <figure class="photo-figure">
+            <div class="photo-frame photo-frame--portrait">
+              <img src="assets/images/portrait-beraterin.jpg" alt="Porträt von Klara Weber draußen im Nachmittagslicht" />
+            </div>
+            <figcaption class="photo-caption">Klara Weber — draußen zu Hause, im Gespräch auf Augenhöhe.</figcaption>
+          </figure>
+
           <div>
-            <span class="eyebrow">Meine Haltung</span>
+            <span class="kicker">Meine Haltung</span>
             <h2>Warum Fachwissen allein nicht reicht – und Lebenserfahrung den Unterschied macht.</h2>
             <p>
               Hallo, ich bin <strong>Klara Weber</strong>. Mein Weg war schon immer von einer zentralen Frage geprägt: <em>Was brauchen Menschen wirklich, um gesund, widerstandsfähig und in echter Verbindung mit sich selbst zu bleiben?</em>
             </p>
             <p>
-              Diese Frage hat mich durch sehr unterschiedliche – und zugleich wunderbar ergänzende – Berufsfelder geführt: von der klinischen Praxis als <strong>Gesundheits- und Krankenpflegerin</strong> über mein Studium der <strong>Sozialen Arbeit (B.A.)</strong> und meine Ausbildungen zur <strong>Systemischen Beraterin (SGST)</strong> sowie <strong>Psychologischen Beraterin (Personal Coach)</strong> bis hin zur <strong>Natur-, Wald- und Achtsamkeitspädagogik</strong>.
+              Diese Frage hat mich durch sehr unterschiedliche – und zugleich wunderbar ergänzende – Welten geführt: von der klinischen Praxis als <strong>Gesundheits- und Krankenpflegerin</strong> über mein Studium der <strong>Sozialen Arbeit (B.A.)</strong> und meine Ausbildungen zur <strong>Systemischen Beraterin (SGST)</strong> sowie <strong>Psychologischen Beraterin (Personal Coach)</strong> bis hin zur <strong>Natur-, Wald- und Achtsamkeitspädagogik</strong>.
             </p>
             <p>
-              Als <strong>angestellte Beraterin in einem Frauenfachverband</strong> erlebe ich jeden Tag, wie viel Frauen schultern – und wie viel Kraft frei wird, wenn sie wieder Zugang zu ihren eigenen Ressourcen finden. Und als <strong>4-fache Mutter</strong> kenne ich das echte Leben mit all seiner Schönheit, Müdigkeit und Lebendigkeit.
+              In meiner täglichen Arbeit als <strong>angestellte Beraterin in einem Frauenfachverband</strong> erlebe ich hautnah, wie viel Frauen leisten – und wie kraftvoll es ist, wenn sie wieder Zugang zu ihren eigenen Ressourcen finden. Und als <strong>4-fache Mutter</strong> weiß ich aus eigener Erfahrung, was es bedeutet, Verantwortung zu tragen, an Grenzen zu stoßen und trotzdem die eigenen Träume nicht aus den Augen zu verlieren.
             </p>
             <p>
               Bei mir erwartet dich kein perfektes Hochglanzbild, sondern echte Präsenz, ein klarer systemischer Blick und die feste Überzeugung: <strong>Alles, was du für deinen nächsten Schritt brauchst, trägst du bereits in dir.</strong>
@@ -657,50 +637,47 @@
         </div>
       </div>
 
-      <!-- Schwerpunkte mit Natur-Stillleben -->
-      <div class="section section--sand">
-        <div class="container split-layout split-layout--reverse">
+      <!-- Schwerpunkte & Wildkräuter -->
+      <div class="band band--linen">
+        <div class="wrap letter-grid" style="grid-template-columns: 1.08fr 0.92fr;">
           <div>
-            <span class="eyebrow">Ganzheitliche Schwerpunkte</span>
+            <span class="kicker">Besondere Schwerpunkte</span>
             <h2>Natur, Wissen und Sinnlichkeit im Einklang</h2>
-            <p>
-              Was meine Arbeit besonders macht, ist die Verbindung aus fundierter Beratungskompetenz und lebendiger Naturerfahrung – bodenständig, evidenznah und mit allen Sinnen erlebbar:
-            </p>
-            <ul class="check-list">
-              <li><strong>Systemische &amp; psychologische Klarheit:</strong> Ressourcenorientierte Lösungen, die dein gesamtes familiäres oder berufliches Umfeld mitdenken.</li>
-              <li><strong>Erlebnis- &amp; tiergestützte Pädagogik:</strong> Echtes Erfahren statt bloßer Theorie – Begegnungen im Freien und mit Tieren öffnen Zugänge jenseits des Kopfes.</li>
-              <li><strong>Wildkräuterpädagogik &amp; Adaptogene:</strong> Altes und modernes Pflanzenwissen über heimische Wildkräuter und adaptogene Stressbegleiter für mehr Balance im Alltag.</li>
-              <li><strong>Nachhaltigkeitsmentoring:</strong> Veränderung, die trägt – ressourcenschonend für deine eigene Energie ebenso wie für unsere Umwelt.</li>
+            <p>Was meine Arbeit prägt, ist das Zusammenspiel aus klarer Beratungsmethodik und lebendiger Naturerfahrung:</p>
+            <ul class="dash-list">
+              <li><strong>Systemische &amp; psychologische Klarheit:</strong> Wir suchen nicht nach Fehlern, sondern nach Zusammenhängen, Stärken und alltagstauglichen Lösungen.</li>
+              <li><strong>Erlebnis- &amp; tiergestützte Pädagogik:</strong> Echtes Erfahren statt bloßer Theorie – draußen und in tiergestützten Impulsen öffnen sich neue Zugänge.</li>
+              <li><strong>Wildkräuterpädagogik &amp; Adaptogene:</strong> Altes und modernes Pflanzenwissen rund um heimische Wildkräuter und adaptogene Stressbegleiter.</li>
+              <li><strong>Nachhaltigkeitsmentoring:</strong> Veränderung, die langfristig trägt – schonend für deine eigene Energie ebenso wie für unsere Umwelt.</li>
             </ul>
           </div>
-          <div class="editorial-frame">
-            <img src="assets/images/wildkraeuter-resilienz.jpg" alt="Frische heimische Wildkräuter, Kamille, Schafgarbe und eine Keramiktasse Tee auf Naturholz im Waldlicht" />
-          </div>
+          <figure class="photo-figure">
+            <div class="photo-frame photo-frame--still">
+              <img src="assets/images/wildkraeuter-resilienz.jpg" alt="Frische heimische Wildkräuter, Kamille, Schafgarbe und eine Keramiktasse Tee auf Naturholz" />
+            </div>
+            <figcaption class="photo-caption">Heimische Wildkräuter und adaptogene Pflanzen bereichern Workshops und Impulse um eine sinnliche Dimension.</figcaption>
+          </figure>
         </div>
       </div>
 
-      <!-- Qualifikationen auf einen Blick -->
-      <div class="section">
-        <div class="container">
-          <div class="section-header">
-            <span class="eyebrow">Qualifikationen &amp; Fundament</span>
-            <h2>Ausbildungen &amp; berufliche Praxis auf einen Blick</h2>
-          </div>
-
-          <div class="grid-3">
-            <div class="qual-card">
+      <!-- Vita / Qualifikationen -->
+      <div class="band">
+        <div class="wrap">
+          <span class="kicker">Qualifikationen &amp; Werdegang</span>
+          <h2>Mein fachliches Fundament auf einen Blick</h2>
+          <div class="vita-grid">
+            <div class="vita-col">
               <h3>Beratung &amp; Coaching</h3>
-              <ul class="qual-list">
+              <ul class="dash-list">
                 <li>Sozialarbeiterin / Sozialpädagogin (B.A.)</li>
                 <li>Systemische Beraterin (SGST)</li>
                 <li>Psychologische Beraterin (Personal Coach)</li>
                 <li>Angestellte Beraterin in einem Frauenfachverband</li>
               </ul>
             </div>
-
-            <div class="qual-card">
+            <div class="vita-col">
               <h3>Natur, Achtsamkeit &amp; Pädagogik</h3>
-              <ul class="qual-list">
+              <ul class="dash-list">
                 <li>Achtsamkeits- &amp; Natur-Resilienztrainerin</li>
                 <li>Natur- und Waldpädagogin</li>
                 <li>Erlebnis- &amp; tiergestützte Pädagogik</li>
@@ -708,31 +685,22 @@
                 <li>Nachhaltigkeitsmentorin</li>
               </ul>
             </div>
-
-            <div class="qual-card">
+            <div class="vita-col">
               <h3>Gesundheit &amp; Lebenserfahrung</h3>
-              <ul class="qual-list">
+              <ul class="dash-list">
                 <li>Examinierte Gesundheits- und Krankenpflegerin</li>
-                <li>4-fache Mutter – gelebte Alltagskompetenz zwischen Familie, Beruf und Selbstfürsorge</li>
-                <li>Ganzheitlicher Blick auf Körper, Nervensystem und Lebenssystem</li>
+                <li>4-fache Mutter – gelebte Alltagskompetenz</li>
+                <li>Ganzheitlicher Blick auf Körper, Nervensystem &amp; Lebenssystem</li>
               </ul>
             </div>
           </div>
-        </div>
-      </div>
 
-      <!-- Abschluss CTA -->
-      <div class="section section--forest section--compact">
-        <div class="container section-header section-header--center" style="margin-bottom: 0;">
-          <span class="eyebrow">Kennenlernen</span>
-          <h2>Lass uns herausfinden, ob die Chemie stimmt.</h2>
-          <p class="lead">
-            Beratung ist Vertrauenssache. In einem kostenfreien Vorgespräch kannst du mich unverbindlich kennenlernen und alle Fragen stellen.
-          </p>
-          <div class="hero-actions" style="justify-content: center;">
-            <button type="button" class="btn btn--primary" data-open-booking>
-              Kostenloses Kennenlerngespräch buchen
-            </button>
+          <div style="margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
+            <div>
+              <h3 style="margin-bottom: 4px;">Lass uns herausfinden, ob die Chemie stimmt.</h3>
+              <p style="margin: 0;">In einem kostenfreien Vorgespräch kannst du mich ganz in Ruhe kennenlernen.</p>
+            </div>
+            <button type="button" class="btn btn--clay" data-open-booking>Kennenlerngespräch vereinbaren</button>
           </div>
         </div>
       </div>
@@ -742,54 +710,52 @@
     <!-- SEITE 5: KONTAKT                                                    -->
     <!-- =================================================================== -->
     <section id="page-kontakt" class="page-view" aria-label="Kontakt">
-      <div class="subpage-hero">
-        <div class="container">
-          <span class="eyebrow">Kontakt</span>
-          <h1>Schön, dass du hier bist. Lass uns ins Gespräch kommen.</h1>
-          <p class="lead">
-            Du hast eine Frage zu einem Angebot, möchtest ein kostenloses Kennenlerngespräch vereinbaren oder interessierst dich für ein Training für dein Team? Buche dir direkt einen Termin oder schreib mir eine Nachricht.
+      <div class="subpage-head">
+        <div class="wrap subpage-head-grid">
+          <div>
+            <span class="kicker">Kontakt</span>
+            <h1 style="margin-bottom: 0;">Schön, dass du hier bist. Lass uns ins Gespräch kommen.</h1>
+          </div>
+          <p class="intro-lead" style="margin-bottom: 0;">
+            Du hast eine Frage zu einem Angebot, möchtest ein kostenloses Kennenlerngespräch vereinbaren oder planst ein Training für dein Team? Ich freue mich auf deine Nachricht.
           </p>
         </div>
       </div>
 
-      <div class="section">
-        <div class="container contact-grid">
-          <!-- Linke Spalte: Direktbuchung & Kontaktdaten -->
-          <div class="contact-panel">
-            <span class="eyebrow">Schnellster Weg</span>
+      <div class="band">
+        <div class="wrap contact-layout">
+          <aside class="dossier-margin">
+            <span class="kicker">Direkter Draht</span>
             <h3>Kostenloses Kennenlerngespräch</h3>
-            <p>
-              Wähle dir ganz unkompliziert einen passenden Termin (15–20 Minuten per Telefon oder Video) – unverbindlich und kostenfrei.
-            </p>
-            <button type="button" class="btn btn--primary" style="width: 100%; margin-bottom: 26px;" data-open-booking>
-              Wunschtermin im Kalender wählen
+            <p style="font-size: 0.93rem;">15–20 Minuten Raum für dein Anliegen – unverbindlich per Telefon oder Video.</p>
+            <button type="button" class="btn btn--clay" style="width: 100%; margin-bottom: 24px;" data-open-booking>
+              Wunschtermin wählen
             </button>
 
-            <div class="meta-row">
-              <span class="meta-label">E-Mail</span>
-              <span class="meta-value">kontakt@klara-weber.de</span>
+            <div class="margin-item">
+              <span class="margin-key">E-Mail</span>
+              <span class="margin-val">kontakt@klara-weber.de</span>
             </div>
-            <div class="meta-row">
-              <span class="meta-label">Telefon / Signal</span>
-              <span class="meta-value">+49 (0) 170 000 0000</span>
+            <div class="margin-item">
+              <span class="margin-key">Telefon / Signal</span>
+              <span class="margin-val">+49 (0) 170 000 0000</span>
             </div>
-            <div class="meta-row">
-              <span class="meta-label">Einsatzgebiet</span>
-              <span class="meta-value">Walk &amp; Talk &amp; aufsuchend in Trier &amp; Umgebung · Online deutschlandweit</span>
+            <div class="margin-item">
+              <span class="margin-key">Einsatzgebiet</span>
+              <span class="margin-val">Walk &amp; Talk &amp; aufsuchend in Trier &amp; Umgebung · Online deutschlandweit</span>
             </div>
-            <div class="meta-row">
-              <span class="meta-label">Antwortzeit</span>
-              <span class="meta-value">In der Regel innerhalb von 1–2 Werktagen persönlich</span>
+            <div class="margin-item">
+              <span class="margin-key">Antwortzeit</span>
+              <span class="margin-val">In der Regel innerhalb von 1–2 Werktagen persönlich</span>
             </div>
-          </div>
+          </aside>
 
-          <!-- Rechte Spalte: Kontaktformular -->
-          <div class="contact-panel">
-            <span class="eyebrow">Nachricht schreiben</span>
+          <div class="stationery-box">
+            <span class="kicker">Nachricht schreiben</span>
             <h3>Wofür darf ich dich unterstützen?</h3>
 
-            <form id="contactForm" class="form-grid" novalidate>
-              <div class="form-row-2">
+            <form id="contactForm" class="form-stack" novalidate>
+              <div class="form-2col">
                 <div class="field">
                   <label for="contactName">Vor- und Nachname *</label>
                   <input id="contactName" name="name" type="text" required placeholder="Dein Name" />
@@ -800,7 +766,7 @@
                 </div>
               </div>
 
-              <div class="form-row-2">
+              <div class="form-2col">
                 <div class="field">
                   <label for="contactPhone">Telefonnummer (optional)</label>
                   <input id="contactPhone" name="phone" type="tel" placeholder="Für einen unkomplizierten Rückruf" />
@@ -823,25 +789,25 @@
                 <textarea id="contactMessage" name="message" rows="5" required placeholder="Erzähl mir gern in ein paar Sätzen, was dich gerade bewegt oder wofür du dir Unterstützung wünschst …"></textarea>
               </div>
 
-              <label class="checkbox-row">
+              <label class="checkbox-line">
                 <input type="checkbox" required />
                 <span>Ich stimme zu, dass meine Angaben zur Beantwortung meiner Anfrage vertraulich verarbeitet werden.</span>
               </label>
 
               <div>
-                <button type="submit" class="btn btn--forest">Nachricht absenden</button>
+                <button type="submit" class="btn btn--moss">Nachricht absenden</button>
               </div>
               <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0;">
                 Deine Anfrage wird selbstverständlich streng vertraulich behandelt.
               </p>
             </form>
 
-            <div id="contactSuccess" class="form-success" role="status" aria-live="polite">
+            <div id="contactSuccess" class="notice-box" role="status" aria-live="polite">
               <h3 style="margin-bottom: 8px;">Vielen Dank für deine Nachricht!</h3>
-              <p style="color: var(--forest-deep); margin-bottom: 14px;">
-                Schön, dass du dich gemeldet hast, <strong data-confirm-name></strong>. Deine Anfrage zum Thema <strong data-confirm-topic></strong> ist im Entwurf erfolgreich erfasst worden. Ich melde mich persönlich innerhalb von 1–2 Werktagen bei dir.
+              <p style="color: var(--moss-ink); margin-bottom: 14px;">
+                Schön, dass du dich gemeldet hast, <strong data-confirm-name></strong>. Deine Anfrage zum Thema <strong data-confirm-topic></strong> wurde in dieser Vorschau erfasst. Ich melde mich persönlich innerhalb von 1–2 Werktagen bei dir.
               </p>
-              <button type="button" id="resetContactForm" class="btn btn--outline btn--sm">
+              <button type="button" id="resetContactForm" class="btn btn--line btn--sm">
                 Weitere Nachricht schreiben
               </button>
             </div>
@@ -853,18 +819,18 @@
 
   <!-- ================= FOOTER ================= -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+    <div class="wrap">
+      <div class="footer-cols">
         <div>
-          <div class="footer-title">Klara Weber</div>
-          <p style="color: rgba(247, 244, 238, 0.74); max-width: 38ch;">
+          <div class="footer-heading">Klara Weber · Trier &amp; Umgebung</div>
+          <p style="font-size: 0.88rem; margin: 0;">
             Systemische &amp; psychologische Beratung in der Natur, Mama-Sprechstunde, Gründerinnen-Begleitung und Natur-Resilienztrainings für Unternehmen.
           </p>
         </div>
         <div>
-          <div class="footer-title">Navigation</div>
-          <ul class="footer-links">
-            <li><button type="button" data-page-target="start">Startseite</button></li>
+          <div class="footer-heading">Seiten</div>
+          <ul class="footer-nav">
+            <li><button type="button" data-page-target="start">Start</button></li>
             <li><button type="button" data-page-target="einzelberatung">Einzelberatung &amp; Mama-Sprechstunde</button></li>
             <li><button type="button" data-page-target="gruppen">Gruppen &amp; Firmenangebote</button></li>
             <li><button type="button" data-page-target="ueber-mich">Über mich</button></li>
@@ -872,15 +838,15 @@
           </ul>
         </div>
         <div>
-          <div class="footer-title">Hinweis</div>
-          <p style="color: rgba(247, 244, 238, 0.7); font-size: 0.84rem;">
+          <div class="footer-heading">Fachlicher Hinweis</div>
+          <p style="font-size: 0.83rem; margin: 0; color: var(--ink-muted);">
             Systemische und psychologische Beratung sowie Impulse zu Achtsamkeit, Wildkräutern und Adaptogenen dienen der Prävention und persönlichen Entwicklung und ersetzen keine ärztliche, heilkundliche oder psychotherapeutische Behandlung.
           </p>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <span>&copy; 2026 Klara Weber · Alle Rechte vorbehalten</span>
+      <div class="footer-legal">
+        <span>&copy; 2026 Klara Weber · Trier</span>
         <span>Impressum · Datenschutz</span>
       </div>
     </div>
@@ -888,15 +854,15 @@
 
   <!-- ================= BOOKING MODAL ================= -->
   <div id="bookingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
-    <div class="modal-card">
+    <div class="modal-sheet">
       <button type="button" id="bookingClose" class="modal-close" aria-label="Dialog schließen">&times;</button>
-      <span class="eyebrow">Kostenlos &amp; unverbindlich</span>
-      <h2 id="bookingTitle" style="font-size: 1.75rem; margin-bottom: 10px;">Kennenlerngespräch wählen</h2>
-      <p style="font-size: 0.94rem;">
+      <span class="kicker">Kostenlos &amp; unverbindlich</span>
+      <h2 id="bookingTitle" style="font-size: 1.65rem; margin-bottom: 8px;">Kennenlerngespräch wählen</h2>
+      <p style="font-size: 0.93rem;">
         15–20 Minuten Raum für dein Anliegen und alle Fragen – ganz entspannt per Telefon oder Video.
       </p>
 
-      <form id="bookingForm" class="form-grid" style="margin-top: 16px;">
+      <form id="bookingForm" class="form-stack" style="margin-top: 16px;">
         <div class="field">
           <label for="bookingChannel">Wie möchten wir sprechen?</label>
           <select id="bookingChannel">
@@ -906,7 +872,7 @@
         </div>
 
         <div>
-          <span class="meta-label" style="margin-bottom: 6px;">Freie Wunschtermine (Vorschau)</span>
+          <span class="margin-key">Freie Wunschtermine (Vorschau)</span>
           <div class="slot-grid">
             <button type="button" class="slot-btn is-selected" data-slot="Dienstag, 10:00 Uhr">Di · 10:00</button>
             <button type="button" class="slot-btn" data-slot="Dienstag, 16:30 Uhr">Di · 16:30</button>
@@ -926,18 +892,16 @@
           <input id="bookingEmail" type="email" required placeholder="name@beispiel.de" />
         </div>
 
-        <button type="submit" class="btn btn--primary" style="width: 100%;">
-          Termin verbindlich anfragen
-        </button>
+        <button type="submit" class="btn btn--clay" style="width: 100%;">Termin anfragen</button>
       </form>
 
-      <div id="bookingSuccess" class="form-success" style="margin-top: 16px;">
+      <div id="bookingSuccess" class="notice-box" style="margin-top: 16px;">
         <h3 style="margin-bottom: 6px;">Dein Wunschtermin ist vorgemerkt!</h3>
-        <p style="color: var(--forest-deep); margin-bottom: 14px;">
+        <p style="color: var(--moss-ink); margin-bottom: 14px;">
           Termin: <strong data-booked-slot></strong>.<br />
           Im Live-Betrieb wird hier automatisch eine Kalendereinladung (z. B. über Cal.com oder Calendly) versendet.
         </p>
-        <button type="button" id="resetBookingBtn" class="btn btn--forest btn--sm">Schließen</button>
+        <button type="button" id="resetBookingBtn" class="btn btn--moss btn--sm">Schließen</button>
       </div>
     </div>
   </div>
