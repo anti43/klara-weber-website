@@ -84,6 +84,12 @@ textarea {
   outline-offset: 3px;
 }
 
+/* Für später vorbereitete Angebote (aktuell ausgeblendet) */
+.is-future-hidden,
+[hidden] {
+  display: none !important;
+}
+
 /* Containers & Rhythms */
 .wrap {
   width: 100%;

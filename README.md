@@ -10,8 +10,10 @@ Frischer, moderner und professioneller Website-Entwurf in **Petrol, Grün & Wei�
 5. **Über mich** (`#ueber-mich`) – Persönliche Haltung, Schwerpunkte (u. a. Erlebnis-/tiergestützte Pädagogik, Wildkräuter & Adaptogene) & strukturierte Qualifikationen.
 6. **Kontakt** (`#kontakt`) – Direkter Kontakt, Erstgespräch & Anfrageformular mit Themen-Vorauswahl.
 
+## Aktuell sichtbare & für später vorbereitete Angebote
+- **Aktuell aktiv:** Systemische & psychologische Einzelberatung (Walk & Talk 60 Min. / 90 Min., aufsuchend oder online) + kostenfreies Kennenlerngespräch (20 Min.).
+- **Für später vorbereitet & ausgeblendet:** `Mama-Sprechstunde`, `Business Soul Circle`, `Mama-(T)Räume` sowie `Achtsamkeits- & Natur-Resilienztrainings für Gruppen & Firmen`. Alle Inhalte bleiben fertig im HTML erhalten (markiert mit `data-future-offer="..."` sowie `class="... is-future-hidden" hidden`) und können jederzeit einzeln wieder eingeblendet werden.
+
 ## Nächste Schritte für den Live-Betrieb
 - `kontakt@klara-weber.de` und `+49 (0) 170 000 0000` durch echte Daten ersetzen (Region ist auf **Trier & Umgebung** eingestellt).
 - Für echte Zahlungen & automatische Buchungscodes lässt sich der Ticketshop an Stripe Checkout / Mollie + Cal.com oder ein kleines Backend anbinden.
-- Beispielbilder in `assets/images/` bei Bedarf gegen eigene Porträt- und Naturaufnahmen austauschen.
-- Für produktiven Formularversand (z. B. via Formspree, Web3Forms oder eigenes Backend) und Cal.com/Calendly-Einbettung lässt sich der Kontaktbereich direkt anbinden.

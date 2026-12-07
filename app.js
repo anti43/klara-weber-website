@@ -163,7 +163,11 @@
      Page Navigation
      ------------------------------------------------------------------------ */
   function setActivePage(pageId, scrollTargetId) {
-    const validPage = pages.some((p) => p.id === `page-${pageId}`) ? pageId : "start";
+    const validPage = pages.some(
+      (p) => p.id === `page-${pageId}` && !p.hidden && !p.classList.contains("is-future-hidden")
+    )
+      ? pageId
+      : "start";
 
     pages.forEach((section) => {
       section.classList.toggle("is-active", section.id === `page-${validPage}`);

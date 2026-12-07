@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Klara Weber — Systemische Beratung in der Natur, Mama-Sprechstunde &amp; Resilienztraining in Trier</title>
+  <title>Klara Weber — Systemische &amp; Psychologische Einzelberatung in der Natur · Trier</title>
   <meta
     name="description"
-    content="Systemische und psychologische Einzelberatung (Walk & Talk) in Trier & Umgebung, Mama-Sprechstunde (auch online), Business Soul Circle, Mama-(T)Räume sowie Achtsamkeits- und Natur-Resilienztrainings für Unternehmen."
+    content="Systemische und psychologische Einzelberatung (Walk & Talk) in Trier & Umgebung, aufsuchend nach Absprache oder flexibel online."
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -22,7 +22,7 @@
       <nav class="main-nav" aria-label="Hauptnavigation">
         <button type="button" class="nav-link is-active" data-page-target="start">Start</button>
         <button type="button" class="nav-link" data-page-target="einzelberatung">Einzelberatung</button>
-        <button type="button" class="nav-link" data-page-target="gruppen">Gruppen &amp; Firmen</button>
+        <button type="button" class="nav-link is-future-hidden" hidden data-future-offer="gruppen" data-page-target="gruppen">Gruppen &amp; Firmen</button>
         <button type="button" class="nav-link" data-page-target="ticketshop">Ticketshop</button>
         <button type="button" class="nav-link" data-page-target="ueber-mich">Über mich</button>
         <button type="button" class="nav-link" data-page-target="kontakt">Kontakt</button>
@@ -41,8 +41,8 @@
     <div id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
       <div class="mobile-nav-list">
         <button type="button" class="nav-link is-active" data-page-target="start">Start</button>
-        <button type="button" class="nav-link" data-page-target="einzelberatung">Einzelberatung &amp; Mama-Sprechstunde</button>
-        <button type="button" class="nav-link" data-page-target="gruppen">Gruppen &amp; Firmen</button>
+        <button type="button" class="nav-link" data-page-target="einzelberatung">Einzelberatung</button>
+        <button type="button" class="nav-link is-future-hidden" hidden data-future-offer="gruppen" data-page-target="gruppen">Gruppen &amp; Firmen</button>
         <button type="button" class="nav-link" data-page-target="ticketshop">Ticketshop &amp; Terminwahl</button>
         <button type="button" class="nav-link" data-page-target="ueber-mich">Über mich</button>
         <button type="button" class="nav-link" data-page-target="kontakt">Kontakt</button>
@@ -83,7 +83,7 @@
           </div>
           <div>
             <p class="intro-lead">
-              Systemische und psychologische Beratung für Frauen, Mütter, Gründerinnen und Teams in Trier &amp; Umgebung sowie online. Wir arbeiten strukturiert an konkreten Fragen aus Familie, Beruf und Führungsalltag – beim Gehen im Freien, im Online-Gespräch oder in der Gruppe.
+              Systemische und psychologische Einzelberatung in Trier &amp; Umgebung sowie online. Wir arbeiten strukturiert an konkreten Fragen aus Alltag, Familie und Beruf – beim Gehen im Freien, aufsuchend nach Absprache oder im Online-Gespräch.
             </p>
 
             <div class="principles-list">
@@ -104,50 +104,65 @@
         </div>
       </div>
 
-      <!-- Angebots-Verzeichnis -->
+      <!-- Angebot: Einzelberatung (weitere Angebote für später ausgeblendet) -->
       <div id="start-angebote" class="band">
         <div class="wrap">
           <div class="editorial-two-col" style="align-items: end;">
             <div>
-              <span class="kicker">Angebote</span>
-              <h2 style="margin-bottom: 0;">Einzelberatung, Gruppen &amp; Firmentrainings</h2>
+              <span class="kicker">Angebot</span>
+              <h2 style="margin-bottom: 0;">Systemische &amp; psychologische Einzelberatung</h2>
             </div>
             <p style="margin-bottom: 4px;">
-              Alle Formate für Einzelpersonen, Mütter, Gründerinnen und Unternehmen im Überblick.
+              Draußen im Walk-&amp;-Talk-Format in Trier &amp; Umgebung, bei Bedarf aufsuchend oder flexibel online.
             </p>
           </div>
 
           <div class="ledger">
             <div class="ledger-row">
-              <span class="ledger-meta">01 · Einzelberatung</span>
-              <h3 class="ledger-title">Systemische Einzelberatung (Walk &amp; Talk)</h3>
-              <p class="ledger-desc">Systemische und psychologische Beratung im Gehen in Trier &amp; Umgebung, aufsuchend nach Absprache oder online.</p>
+              <span class="ledger-meta">01 · Vorgespräch</span>
+              <h3 class="ledger-title">Kostenloses Kennenlerngespräch (20 Min.)</h3>
+              <p class="ledger-desc">Kurzes Vorgespräch per Telefon oder Video, um dein Anliegen und offene Fragen vorab unverbindlich zu klären.</p>
+              <button type="button" class="link-underline" data-open-booking>Termin anfragen &rarr;</button>
+            </div>
+
+            <div class="ledger-row">
+              <span class="ledger-meta">02 · 60 Minuten</span>
+              <h3 class="ledger-title">Einzelberatung Walk &amp; Talk (60 Min.)</h3>
+              <p class="ledger-desc">Systemische und psychologische Einzelberatung im Gehen in Trier &amp; Umgebung, aufsuchend nach Absprache oder online (95 €).</p>
               <button type="button" class="link-underline" data-page-target="einzelberatung" data-scroll-to="walk-and-talk">Details &rarr;</button>
             </div>
 
             <div class="ledger-row">
-              <span class="ledger-meta">02 · Für Mütter</span>
+              <span class="ledger-meta">03 · 90 Minuten</span>
+              <h3 class="ledger-title">Einzelberatung Vertiefung (90 Min.)</h3>
+              <p class="ledger-desc">Ausführliche Einzelsitzung mit mehr Zeit für komplexere Fragestellungen und berufliche oder private Entscheidungen (135 €).</p>
+              <button type="button" class="link-underline" data-buy-ticket="walk-90">Buchen &rarr;</button>
+            </div>
+
+            <!-- Für später vorbereitet & aktuell ausgeblendet -->
+            <div class="ledger-row is-future-hidden" hidden data-future-offer="mama">
+              <span class="ledger-meta">Für Mütter</span>
               <h3 class="ledger-title">Mama-Sprechstunde (auch online)</h3>
               <p class="ledger-desc">Beratung bei Mental Load, Überlastung, Rollenkonflikten und beruflichem Wiedereinstieg – vor Ort oder per Video.</p>
               <button type="button" class="link-underline" data-page-target="einzelberatung" data-scroll-to="mama-sprechstunde">Details &rarr;</button>
             </div>
 
-            <div class="ledger-row">
-              <span class="ledger-meta">03 · Gründerinnen</span>
+            <div class="ledger-row is-future-hidden" hidden data-future-offer="soul-circle">
+              <span class="ledger-meta">Gründerinnen</span>
               <h3 class="ledger-title">Business Soul Circle</h3>
               <p class="ledger-desc">Moderierte Kleingruppe für selbstständige Frauen zu Selbstführung, Grenzen, Positionierung und Erfahrungsaustausch.</p>
               <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="business-soul-circle">Details &rarr;</button>
             </div>
 
-            <div class="ledger-row">
-              <span class="ledger-meta">04 · Für Mütter</span>
+            <div class="ledger-row is-future-hidden" hidden data-future-offer="mama-traeume">
+              <span class="ledger-meta">Für Mütter</span>
               <h3 class="ledger-title">Mama-(T)Räume</h3>
               <p class="ledger-desc">Workshop zur Ziel- und Visionsarbeit für Mütter: persönliche Prioritäten klären und konkrete nächste Schritte planen.</p>
               <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="mama-traeume">Details &rarr;</button>
             </div>
 
-            <div class="ledger-row">
-              <span class="ledger-meta">05 · Gruppen &amp; Firmen</span>
+            <div class="ledger-row is-future-hidden" hidden data-future-offer="unternehmen">
+              <span class="ledger-meta">Gruppen &amp; Firmen</span>
               <h3 class="ledger-title">Achtsamkeits- &amp; Natur-Resilienztrainings</h3>
               <p class="ledger-desc">Praxisnahe Workshops und Teamtage im Freien zu Stressprävention, Teamkommunikation und Gesundheitsförderung.</p>
               <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="unternehmen">Details &rarr;</button>
@@ -194,8 +209,8 @@
           <h2>Erst buchen, dann Termin wählen</h2>
           <div class="steps-strip">
             <div class="step-col">
-              <span class="step-roman">1. Angebot buchen</span>
-              <p>Im Ticketshop wählst du das gewünschte Einzel- oder Gruppenformat und buchst es direkt.</p>
+              <span class="step-roman">1. Einzelberatung buchen</span>
+              <p>Im Ticketshop wählst du 60 oder 90 Minuten Einzelberatung (oder das kostenfreie Vorgespräch) und buchst direkt.</p>
             </div>
             <div class="step-col">
               <span class="step-roman">2. Buchungscode erhalten</span>
@@ -217,7 +232,7 @@
             <h2 style="margin-bottom: 0;">Direkt buchen oder vorab kurz sprechen</h2>
           </div>
           <div>
-            <p>Buche dein Ticket direkt im Shop oder vereinbare ein kostenloses 20-minütiges Vorgespräch zur Klärung offener Fragen.</p>
+            <p>Buche deine Einzelberatung direkt im Ticketshop oder vereinbare ein kostenloses 20-minütiges Vorgespräch zur Klärung offener Fragen.</p>
             <div class="hero-actions">
               <button type="button" class="btn btn--clay" data-page-target="ticketshop">Zum Ticketshop</button>
               <button type="button" class="btn btn--line-light" data-open-booking>Kennenlerngespräch (20 Min.)</button>
@@ -228,23 +243,23 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- SEITE 2: EINZELBERATUNG & MAMA-SPRECHSTUNDE                         -->
+    <!-- SEITE 2: EINZELBERATUNG                                             -->
     <!-- =================================================================== -->
-    <section id="page-einzelberatung" class="page-view" aria-label="Einzelberatung und Mama-Sprechstunde">
+    <section id="page-einzelberatung" class="page-view" aria-label="Einzelberatung">
       <div class="subpage-head">
         <div class="wrap">
           <div class="subpage-head-grid">
             <div>
               <span class="kicker">1:1 Beratung</span>
-              <h1 style="margin-bottom: 0;">Einzelberatung &amp; Mama-Sprechstunde</h1>
+              <h1 style="margin-bottom: 0;">Systemische &amp; psychologische Einzelberatung</h1>
             </div>
             <p class="intro-lead" style="margin-bottom: 0;">
               Walk &amp; Talk in Trier &amp; Umgebung, aufsuchende Beratung bei Bedarf oder flexibel online.
             </p>
           </div>
           <div class="anchor-nav">
-            <button type="button" class="anchor-link" data-scroll-only="walk-and-talk">Walk &amp; Talk Einzelberatung</button>
-            <button type="button" class="anchor-link" data-scroll-only="mama-sprechstunde">Mama-Sprechstunde (auch online)</button>
+            <button type="button" class="anchor-link" data-scroll-only="walk-and-talk">Ablauf &amp; Themen</button>
+            <button type="button" class="anchor-link is-future-hidden" hidden data-future-offer="mama" data-scroll-only="mama-sprechstunde">Mama-Sprechstunde (auch online)</button>
             <button type="button" class="anchor-link" data-scroll-only="faq-einzel">Häufige Fragen</button>
           </div>
         </div>
@@ -256,7 +271,7 @@
           <div class="dossier-grid">
             <div>
               <span class="kicker">Einzelberatung</span>
-              <h2>Systemische &amp; psychologische Beratung im Walk-&amp;-Talk-Format</h2>
+              <h2>Beratung im Walk-&amp;-Talk-Format, aufsuchend oder online</h2>
               <p>
                 Statt in einem geschlossenen Beratungsraum findet das Gespräch beim Gehen im Freien statt. Das Nebeneinander-Gehen schafft eine ruhige Gesprächsatmosphäre und hilft, komplexe Themen strukturiert zu betrachten.
               </p>
@@ -291,7 +306,10 @@
               </div>
               <div style="margin-top: 22px; display: grid; gap: 10px;">
                 <button type="button" class="btn btn--clay" data-buy-ticket="walk-60">
-                  Walk &amp; Talk Ticket buchen
+                  Einzelberatung (60 Min.) buchen
+                </button>
+                <button type="button" class="btn btn--moss btn--sm" data-buy-ticket="walk-90">
+                  Vertiefung (90 Min.) buchen
                 </button>
                 <button type="button" class="btn btn--line btn--sm" data-open-booking>
                   Kennenlerngespräch (20 Min.)
@@ -301,8 +319,8 @@
           </div>
         </article>
 
-        <!-- Dossier 2: Mama-Sprechstunde -->
-        <article id="mama-sprechstunde" class="dossier">
+        <!-- Dossier 2: Mama-Sprechstunde (für später ausgeblendet) -->
+        <article id="mama-sprechstunde" class="dossier is-future-hidden" hidden data-future-offer="mama">
           <div class="dossier-grid">
             <div>
               <span class="kicker">Für Mütter · Vor Ort &amp; Online</span>
@@ -365,7 +383,7 @@
             </div>
             <div class="faq-item">
               <button type="button" class="faq-trigger" aria-expanded="false">
-                <span>Was gilt bei schlechtem Wetter oder Krankheit eines Kindes?</span>
+                <span>Was gilt bei schlechtem Wetter oder kurzfristiger Verhinderung?</span>
                 <span class="faq-plus" aria-hidden="true">+</span>
               </button>
               <div class="faq-content">
@@ -387,9 +405,9 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- SEITE 3: GRUPPEN & FORMATE                                          -->
+    <!-- SEITE 3: GRUPPEN & FORMATE (FÜR SPÄTER AUSGEBLENDET)                -->
     <!-- =================================================================== -->
-    <section id="page-gruppen" class="page-view" aria-label="Gruppen, Kreise und Firmenangebote">
+    <section id="page-gruppen" class="page-view is-future-hidden" hidden data-future-offer="gruppen" aria-label="Gruppen, Kreise und Firmenangebote">
       <div class="subpage-head">
         <div class="wrap">
           <div class="subpage-head-grid">
@@ -578,16 +596,16 @@
             <p>Je nach Fragestellung kombiniere ich systemische Beratung mit praxisnahen natur- und erlebnispädagogischen Elementen:</p>
             <ul class="dash-list">
               <li><strong>Systemische &amp; psychologische Beratung:</strong> Blick auf Zusammenhänge in Familie, Beruf und Umfeld mit Fokus auf konkrete Handlungsoptionen.</li>
-              <li><strong>Erlebnis- &amp; tiergestützte Pädagogik:</strong> Praxisnahe Übungen im Freien und – nach Absprache – tiergestützte Sequenzen, besonders für Gruppen und Teams.</li>
-              <li><strong>Wildkräuterpädagogik &amp; Adaptogene:</strong> Fundiertes Wissen zu heimischen Wildkräutern und adaptogenen Pflanzen als Ergänzung in Workshops und Trainings.</li>
-              <li><strong>Nachhaltigkeitsmentoring:</strong> Ressourcenschonender Umgang mit eigener Belastbarkeit sowie nachhaltige Ansätze im Alltag und Betrieb.</li>
+              <li><strong>Natur-, Wald- &amp; Erlebnispädagogik:</strong> Praxisnahe Methoden im Freien und – je nach Setting – erlebnis- und tiergestützte Elemente.</li>
+              <li><strong>Wildkräuterpädagogik &amp; Adaptogene:</strong> Fundiertes Wissen zu heimischen Wildkräutern und adaptogenen Pflanzen als optionale Ergänzung.</li>
+              <li><strong>Nachhaltigkeitsmentoring:</strong> Ressourcenschonender Umgang mit eigener Belastbarkeit im Alltag und Beruf.</li>
             </ul>
           </div>
           <figure class="photo-figure">
             <div class="photo-frame photo-frame--still">
               <img src="assets/images/wildkraeuter-resilienz.jpg" alt="Heimische Wildkräuter, Kamille, Schafgarbe und Kräutertee auf Holz" />
             </div>
-            <figcaption class="photo-caption">Wildkräuterpädagogik &amp; Adaptogene als praxisnaher Bestandteil von Workshops.</figcaption>
+            <figcaption class="photo-caption">Natur- und Wildkräuterwissen als ergänzender Fachbereich.</figcaption>
           </figure>
         </div>
       </div>
@@ -622,7 +640,7 @@
               <ul class="dash-list">
                 <li>Examinierte Gesundheits- und Krankenpflegerin</li>
                 <li>4-fache Mutter</li>
-                <li>Beratungserfahrung in Einzel-, Gruppen- und Teamsettings</li>
+                <li>Langjährige Beratungspraxis mit Einzelpersonen und Familien</li>
               </ul>
             </div>
           </div>
@@ -630,7 +648,7 @@
           <div style="margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;">
             <div>
               <h3 style="margin-bottom: 4px;">Fragen vorab klären</h3>
-              <p style="margin: 0;">In einem kostenfreien 20-minütigen Erstgespräch besprechen wir dein Anliegen und das passende Format.</p>
+              <p style="margin: 0;">In einem kostenfreien 20-minütigen Erstgespräch besprechen wir dein Anliegen unverbindlich.</p>
             </div>
             <button type="button" class="btn btn--clay" data-open-booking>Kennenlerngespräch vereinbaren</button>
           </div>
@@ -649,7 +667,7 @@
             <h1 style="margin-bottom: 0;">Kontakt &amp; Anfragen</h1>
           </div>
           <p class="intro-lead" style="margin-bottom: 0;">
-            Für Fragen zu Angeboten, individuelle Firmentrainings oder ein kostenloses Vorgespräch.
+            Für Fragen zur Einzelberatung oder ein kostenloses Vorgespräch.
           </p>
         </div>
       </div>
@@ -659,7 +677,7 @@
           <aside class="dossier-margin">
             <span class="kicker">Direktkontakt</span>
             <h3>Erstgespräch &amp; Erreichbarkeit</h3>
-            <p style="font-size: 0.93rem;">Einzel- und Gruppentickets buchst du direkt im Ticketshop. Für allgemeine Fragen oder Firmentrainings nutze das Formular oder melde dich direkt.</p>
+            <p style="font-size: 0.93rem;">Termine für die Einzelberatung buchst du direkt im Ticketshop. Für Fragen vorab nutze das Formular oder melde dich direkt.</p>
             <button type="button" class="btn btn--clay" style="width: 100%; margin-bottom: 10px;" data-page-target="ticketshop">
               Zum Ticketshop
             </button>
@@ -710,11 +728,11 @@
                   <label for="contactTopic">Thema</label>
                   <select id="contactTopic" name="topic">
                     <option value="Erstgespräch / Allgemeine Frage">Erstgespräch / Allgemeine Frage</option>
-                    <option value="Systemische Einzelberatung (Walk & Talk / aufsuchend)">Systemische Einzelberatung (Walk &amp; Talk / aufsuchend)</option>
-                    <option value="Mama-Sprechstunde (vor Ort / online)">Mama-Sprechstunde (vor Ort / online)</option>
-                    <option value="Business Soul Circle für Gründerinnen">Business Soul Circle für Gründerinnen</option>
-                    <option value="Mama-(T)Räume (Ziel- & Visionsarbeit)">Mama-(T)Räume (Ziel- &amp; Visionsarbeit)</option>
-                    <option value="Achtsamkeits- & Natur-Resilienztraining für Firmen / Gruppen">Achtsamkeits- &amp; Natur-Resilienztraining für Firmen / Gruppen</option>
+                    <option value="Systemische Einzelberatung (Walk & Talk / aufsuchend / online)">Systemische Einzelberatung (Walk &amp; Talk / aufsuchend / online)</option>
+                    <option value="Mama-Sprechstunde (vor Ort / online)" hidden disabled data-future-offer="mama">Mama-Sprechstunde (vor Ort / online)</option>
+                    <option value="Business Soul Circle für Gründerinnen" hidden disabled data-future-offer="soul-circle">Business Soul Circle für Gründerinnen</option>
+                    <option value="Mama-(T)Räume (Ziel- & Visionsarbeit)" hidden disabled data-future-offer="mama-traeume">Mama-(T)Räume (Ziel- &amp; Visionsarbeit)</option>
+                    <option value="Achtsamkeits- & Natur-Resilienztraining für Firmen / Gruppen" hidden disabled data-future-offer="unternehmen">Achtsamkeits- &amp; Natur-Resilienztraining für Firmen / Gruppen</option>
                   </select>
                 </div>
               </div>
@@ -763,7 +781,7 @@
               <h1 style="margin-bottom: 0;">Erst buchen, dann Termin wählen</h1>
             </div>
             <p class="intro-lead" style="margin-bottom: 0;">
-              Wähle ein Angebot und buche es direkt. Mit dem Buchungscode legst du anschließend sofort oder später deinen Wunschtermin fest.
+              Wähle deine Einzelberatung oder ein kostenfreies Vorgespräch. Mit dem Buchungscode legst du anschließend sofort oder später deinen Wunschtermin fest.
             </p>
           </div>
 
@@ -771,8 +789,8 @@
             <button type="button" class="shop-step-btn is-active" data-shop-step="buchen" role="tab">
               <span class="shop-step-num">01</span>
               <span>
-                <span class="shop-step-title">Angebot buchen</span>
-                <span class="shop-step-sub">Einzeltermine, Pakete, Workshops &amp; Circles</span>
+                <span class="shop-step-title">Einzelberatung buchen</span>
+                <span class="shop-step-sub">60 oder 90 Minuten &amp; kostenfreies Vorgespräch</span>
               </span>
             </button>
             <button type="button" class="shop-step-btn" data-shop-step="termin" role="tab">
@@ -793,7 +811,8 @@
 
           <div class="shop-layout">
             <div>
-              <div class="shop-filter-bar" aria-label="Kategorien filtern">
+              <!-- Kategoriefilter aktuell ausgeblendet, solange nur Einzelberatung aktiv ist -->
+              <div class="shop-filter-bar is-future-hidden" hidden data-future-offer="filter" aria-label="Kategorien filtern">
                 <button type="button" class="filter-tab is-active" data-shop-filter="all">Alle Tickets</button>
                 <button type="button" class="filter-tab" data-shop-filter="einzel">Einzelberatung</button>
                 <button type="button" class="filter-tab" data-shop-filter="mama">Für Mütter</button>
@@ -827,7 +846,8 @@
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="mama" data-ticket-row="mama-60">
+                <!-- Für später vorbereitet & aktuell ausgeblendet -->
+                <article class="ticket-row is-future-hidden" hidden data-future-offer="mama" data-cat="mama" data-ticket-row="mama-60">
                   <div>
                     <span class="ticket-cat">Für Mütter · Auch online</span>
                     <h3>Mama-Sprechstunde (60 Min.)</h3>
@@ -840,7 +860,7 @@
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="mama" data-ticket-row="mama-3er">
+                <article class="ticket-row is-future-hidden" hidden data-future-offer="mama" data-cat="mama" data-ticket-row="mama-3er">
                   <div>
                     <span class="ticket-cat">Für Mütter · 3er-Paket</span>
                     <h3>Mama-Begleitpaket (3 × 60 Min.)</h3>
@@ -853,7 +873,7 @@
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="gruppen" data-ticket-row="mama-traeume">
+                <article class="ticket-row is-future-hidden" hidden data-future-offer="mama-traeume" data-cat="gruppen" data-ticket-row="mama-traeume">
                   <div>
                     <span class="ticket-cat">Workshop · Ziel- &amp; Visionsarbeit</span>
                     <h3>Mama-(T)Räume · Workshop-Ticket</h3>
@@ -866,7 +886,7 @@
                   </div>
                 </article>
 
-                <article class="ticket-row" data-cat="gruppen" data-ticket-row="soul-circle">
+                <article class="ticket-row is-future-hidden" hidden data-future-offer="soul-circle" data-cat="gruppen" data-ticket-row="soul-circle">
                   <div>
                     <span class="ticket-cat">Für Gründerinnen · 4 Treffen</span>
                     <h3>Business Soul Circle · Platz-Ticket</h3>
@@ -893,7 +913,7 @@
                 </article>
               </div>
 
-              <p style="font-size: 0.88rem; margin-top: 22px;">
+              <p class="is-future-hidden" hidden data-future-offer="unternehmen" style="font-size: 0.88rem; margin-top: 22px;">
                 <strong>Unternehmen &amp; Teams:</strong> Achtsamkeits- und Natur-Resilienztrainings werden individuell nach Gruppengröße und Umfang geplant.
                 <button type="button" class="link-underline" data-page-target="kontakt" data-preset-topic="Achtsamkeits- & Natur-Resilienztraining für Firmen / Gruppen">Angebot anfragen &rarr;</button>
               </p>
@@ -993,15 +1013,15 @@
         <div>
           <div class="footer-heading">Klara Weber · Trier &amp; Umgebung</div>
           <p style="font-size: 0.88rem; margin: 0;">
-            Systemische &amp; psychologische Beratung in der Natur, Mama-Sprechstunde, Gruppenformate und Natur-Resilienztrainings für Unternehmen.
+            Systemische &amp; psychologische Einzelberatung in der Natur (Walk &amp; Talk), aufsuchend nach Absprache und online.
           </p>
         </div>
         <div>
           <div class="footer-heading">Seiten</div>
           <ul class="footer-nav">
             <li><button type="button" data-page-target="start">Start</button></li>
-            <li><button type="button" data-page-target="einzelberatung">Einzelberatung &amp; Mama-Sprechstunde</button></li>
-            <li><button type="button" data-page-target="gruppen">Gruppen &amp; Firmenangebote</button></li>
+            <li><button type="button" data-page-target="einzelberatung">Einzelberatung</button></li>
+            <li class="is-future-hidden" hidden data-future-offer="gruppen"><button type="button" data-page-target="gruppen">Gruppen &amp; Firmenangebote</button></li>
             <li><button type="button" data-page-target="ticketshop">Ticketshop &amp; Terminwahl</button></li>
             <li><button type="button" data-page-target="ueber-mich">Über mich</button></li>
             <li><button type="button" data-page-target="kontakt">Kontakt</button></li>
