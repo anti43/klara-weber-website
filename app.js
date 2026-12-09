@@ -127,28 +127,20 @@
     "19:30 Uhr",
   ];
 
-  const STORAGE_KEY = "kw_booked_tickets_v1";
+  // Strictly volatile in-memory session state only (no Cookies, no localStorage, no sessionStorage — § 25 TDDDG)
   let selectedTicketId = null;
-  let bookedTickets = loadBookedTickets();
+  let bookedTickets = [];
   let activeTicketCode = null;
   let selectedDateObj = INDIVIDUAL_DATES[0];
   let selectedTimeStr = INDIVIDUAL_TIMES[0];
 
-  function loadBookedTickets() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      return raw ? JSON.parse(raw) : [];
-    } catch (_) {
-      return [];
-    }
-  }
-
-  function saveBookedTickets() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(bookedTickets));
-    } catch (_) {
-      // Ignore storage restrictions
-    }
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function formatEuro(amount) {
@@ -236,6 +228,7 @@
     const priceEl = document.getElementById("selectedOfferPrice");
     const metaEl = document.getElementById("selectedOfferMeta");
     const paymentField = document.getElementById("shopPaymentField");
+    const submitBtn = document.getElementById("shopSubmitBtn");
 
     if (emptyState) emptyState.style.display = "none";
     if (selectedWrap) selectedWrap.style.display = "block";
@@ -243,6 +236,9 @@
     if (priceEl) priceEl.textContent = formatEuro(info.price);
     if (metaEl) metaEl.textContent = info.meta;
     if (paymentField) paymentField.style.display = info.price === 0 ? "none" : "block";
+    if (submitBtn) {
+      submitBtn.textContent = info.price === 0 ? "Kostenfrei buchen" : "Zahlungspflichtig buchen";
+    }
 
     if (scrollToPanel && window.innerWidth <= 960) {
       const panel = document.getElementById("directBookingPanel");
@@ -273,30 +269,29 @@
     };
 
     bookedTickets.unshift(record);
-    saveBookedTickets();
     updateStep2Badge();
 
     const confirmWrap = document.getElementById("orderConfirmation");
     if (confirmWrap) {
       confirmWrap.innerHTML = `
-        <span class="kicker">Buchung erfolgreich</span>
-        <h3 style="margin-bottom: 6px;">Vielen Dank, ${buyerName} — dein Ticket ist bereit!</h3>
+        <span class="kicker">Vorschau · Buchung erfasst</span>
+        <h3 style="margin-bottom: 6px;">Vielen Dank, ${escapeHtml(buyerName)} — dein Ticket ist bereit!</h3>
         <p style="font-size: 0.92rem; margin-bottom: 14px;">
-          Du kannst jetzt direkt deinen Wunschtermin wählen oder den Buchungscode später jederzeit wieder einlösen.
+          Du kannst jetzt direkt deinen Wunschtermin wählen (Hinweis: Da diese Website keine Cookies und keinen Browser-Speicher nutzt, gilt der Vorschau-Code für die aktuelle Sitzung).
         </p>
         <div class="paper-ticket">
           <div class="paper-ticket-top">
             <div>
-              <div style="font-weight: 700; font-size: 1.08rem; color: var(--petrol);">${record.title}</div>
-              <div style="font-size: 0.82rem; color: var(--ink-muted);">Gebucht am ${record.bookedAt} · ${record.payment}</div>
+              <div style="font-weight: 700; font-size: 1.08rem; color: var(--petrol);">${escapeHtml(record.title)}</div>
+              <div style="font-size: 0.82rem; color: var(--ink-muted);">Erstellt am ${escapeHtml(record.bookedAt)} · ${escapeHtml(record.payment)}</div>
             </div>
-            <span class="ticket-code-tag">${record.code}</span>
+            <span class="ticket-code-tag">${escapeHtml(record.code)}</span>
           </div>
           <div class="paper-ticket-body">
-            <div>Status: <span class="ticket-status">Gebucht · ${record.sessionsTotal} ${record.sessionsTotal === 1 ? "Termin offen" : "Termine offen"}</span></div>
+            <div>Status: <span class="ticket-status">Bereit · ${record.sessionsTotal} ${record.sessionsTotal === 1 ? "Termin offen" : "Termine offen"}</span></div>
             <div style="margin-top: 8px;">
-              <button type="button" class="btn btn--clay btn--sm" data-schedule-code="${record.code}">
-                Jetzt Wunschtermin für ${record.code} wählen &rarr;
+              <button type="button" class="btn btn--clay btn--sm" data-schedule-code="${escapeHtml(record.code)}">
+                Jetzt Wunschtermin für ${escapeHtml(record.code)} wählen &rarr;
               </button>
             </div>
           </div>
@@ -526,7 +521,6 @@
           mode,
           note,
         });
-        saveBookedTickets();
         updateStep2Badge();
         renderSavedTickets();
         renderScheduler();
@@ -672,6 +666,7 @@
       const scrollTo = pageTrigger.dataset.scrollTo || null;
       const presetTopic = pageTrigger.dataset.presetTopic || null;
 
+      closeBookingModal();
       setActivePage(targetPage, scrollTo);
 
       if (presetTopic) {
@@ -818,6 +813,12 @@
       closeBookingModal();
     });
   }
+
+  // Browser hash navigation support (#impressum, #datenschutz, etc.)
+  window.addEventListener("hashchange", () => {
+    const hashPage = window.location.hash.replace("#", "") || "start";
+    setActivePage(hashPage);
+  });
 
   // Init
   updateStep2Badge();

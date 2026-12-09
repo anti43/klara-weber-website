@@ -8,6 +8,7 @@
     name="description"
     content="Systemische und psychologische Einzelberatung (Walk & Talk) in Trier & Umgebung, aufsuchend nach Absprache oder flexibel online."
   />
+  <meta name="referrer" content="same-origin" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -50,6 +51,11 @@
       <button type="button" class="btn btn--clay" style="width: 100%;" data-page-target="ticketshop">
         Zum Ticketshop
       </button>
+      <div class="mobile-legal-links">
+        <a href="#impressum" data-page-target="impressum">Impressum</a>
+        <span aria-hidden="true">·</span>
+        <a href="#datenschutz" data-page-target="datenschutz">Datenschutz</a>
+      </div>
     </div>
   </header>
 
@@ -163,13 +169,16 @@
               <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="mama-traeume">Details &rarr;</button>
             </div>
 
-            <div class="ledger-row is-future-hidden" hidden data-future-offer="unternehmen">
+              <div class="ledger-row is-future-hidden" hidden data-future-offer="unternehmen">
               <span class="ledger-meta">Gruppen &amp; Firmen</span>
               <h3 class="ledger-title">Achtsamkeits- &amp; Natur-Resilienztrainings</h3>
               <p class="ledger-desc">Praxisnahe Workshops und Teamtage im Freien zu Stressprävention, Teamkommunikation und Gesundheitsförderung.</p>
               <button type="button" class="link-underline" data-page-target="gruppen" data-scroll-to="unternehmen">Details &rarr;</button>
             </div>
           </div>
+          <p class="price-legal-note">
+            Alle Preisangaben sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer erhoben und ausgewiesen.
+          </p>
         </div>
       </div>
 
@@ -300,7 +309,7 @@
               </div>
               <div class="margin-item">
                 <span class="margin-key">Dauer &amp; Honorar</span>
-                <span class="margin-val">60 Min. (95 €) oder 90 Min. (135 €)</span>
+                <span class="margin-val">60 Min. (95 €) oder 90 Min. (135 €)<br /><small style="color: var(--ink-muted); font-size: 0.78rem;">Endpreise gem. § 19 UStG (umsatzsteuerfrei)</small></span>
               </div>
               <div class="margin-item">
                 <span class="margin-key">Ablauf</span>
@@ -744,16 +753,15 @@
                 <textarea id="contactMessage" name="message" rows="5" required placeholder="Kurze Beschreibung deines Anliegens …"></textarea>
               </div>
 
-              <label class="checkbox-line">
-                <input type="checkbox" required />
-                <span>Ich stimme zu, dass meine Angaben zur Beantwortung meiner Anfrage verarbeitet werden.</span>
-              </label>
+              <p class="form-privacy-note">
+                Deine Angaben werden ausschließlich zur Bearbeitung deiner Anfrage verwendet (Art. 6 Abs. 1 lit. b DSGVO). Details findest du in der <a href="#datenschutz" class="link-underline" data-page-target="datenschutz">Datenschutzerklärung</a>.
+              </p>
 
               <div>
                 <button type="submit" class="btn btn--moss">Nachricht absenden</button>
               </div>
-              <p style="font-size: 0.82rem; color: var(--ink-muted); margin: 0;">
-                Alle Angaben werden vertraulich behandelt.
+              <p style="font-size: 0.8rem; color: var(--ink-muted); margin: 0;">
+                Vorschau-Hinweis: Eingaben werden in dieser Vorschau nur lokal im Browser angezeigt und nicht an einen Server gesendet.
               </p>
             </form>
 
@@ -915,6 +923,10 @@
                 </article>
               </div>
 
+              <p class="price-legal-note">
+                Alle Preisangaben sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer erhoben und ausgewiesen.
+              </p>
+
               <p class="is-future-hidden" hidden data-future-offer="unternehmen" style="font-size: 0.88rem; margin-top: 22px;">
                 <strong>Unternehmen &amp; Teams:</strong> Achtsamkeits- und Natur-Resilienztrainings werden individuell nach Gruppengröße und Umfang geplant.
                 <button type="button" class="link-underline" data-page-target="kontakt" data-preset-topic="Achtsamkeits- & Natur-Resilienztraining für Firmen / Gruppen">Angebot anfragen &rarr;</button>
@@ -951,23 +963,24 @@
                     <input id="shopEmail" type="email" required placeholder="name@beispiel.de" />
                   </div>
                   <div id="shopPaymentField" class="field">
-                    <label for="shopPayment">Zahlungsart</label>
+                    <label for="shopPayment">Zahlungsart (ohne externe Zahlungs-Tracker)</label>
                     <select id="shopPayment">
                       <option value="Rechnung / Überweisung">Rechnung / Überweisung</option>
-                      <option value="SEPA-Lastschrift">SEPA-Lastschrift</option>
-                      <option value="Kreditkarte / Apple Pay (Stripe)">Kreditkarte / Apple Pay (Stripe)</option>
-                      <option value="PayPal">PayPal</option>
                     </select>
                   </div>
                   <label class="checkbox-line">
                     <input type="checkbox" required />
-                    <span>Ich buche dieses Ticket verbindlich. Den Termin wähle ich im Anschluss mit dem Buchungscode.</span>
+                    <span id="shopCheckboxText">Ich habe die <a href="#impressum" class="link-underline" data-page-target="impressum" data-scroll-to="widerruf">Widerrufsbelehrung</a> zur Kenntnis genommen. Den Termin wähle ich im Anschluss mit dem Buchungscode.</span>
                   </label>
-                  <button type="submit" class="btn btn--clay" style="width: 100%;">
-                    Verbindlich buchen &amp; Code erhalten
+                  <p class="form-privacy-note" style="margin: 0;">
+                    Hinweise zur Datenverarbeitung (ohne Cookies &amp; ohne Browser-Speicher) findest du in der <a href="#datenschutz" class="link-underline" data-page-target="datenschutz">Datenschutzerklärung</a>.
+                  </p>
+                  <button type="submit" id="shopSubmitBtn" class="btn btn--clay" style="width: 100%;">
+                    Zahlungspflichtig buchen
                   </button>
                   <p style="font-size: 0.78rem; color: var(--ink-muted); margin: 0;">
-                    Umbuchung bis 24 Stunden vor Termin kostenfrei. Hinweis: Entwurf ohne echte Zahlungsabbuchung.
+                    Endpreis gem. § 19 UStG (umsatzsteuerfrei) · Umbuchung bis 24 Std. vor Termin kostenfrei.<br />
+                    <strong>Vorschau-Modus:</strong> Es wird noch kein Vertrag geschlossen und es werden keine Daten übertragen.
                   </p>
                 </form>
               </div>
@@ -983,7 +996,7 @@
             <span class="kicker">Buchungscode einlösen</span>
             <h3 style="margin-bottom: 10px;">Gebuchtes Ticket</h3>
             <p style="font-size: 0.9rem;">
-              Buchungscode eingeben oder unten ein gebuchtes Ticket anklicken.
+              Buchungscode eingeben oder unten ein in dieser Sitzung gebuchtes Ticket anklicken.
             </p>
 
             <form id="codeLookupForm" style="margin-bottom: 14px;">
@@ -992,17 +1005,316 @@
                 <button type="submit" class="btn btn--moss btn--sm">Laden</button>
               </div>
               <p id="lookupError" style="display:none; color: #b42318; font-size: 0.82rem; margin: 8px 0 0;">
-                Kein Ticket mit diesem Code gefunden. Bitte Eingabe prüfen oder zuerst in Schritt 1 buchen.
+                Kein Ticket mit diesem Code in der aktuellen Sitzung gefunden. Bitte zuerst in Schritt 1 buchen.
               </p>
             </form>
 
             <div style="margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--rule);">
-              <span class="margin-key">Meine gebuchten Tickets</span>
+              <span class="margin-key">Tickets dieser Sitzung (kein Browser-Speicher)</span>
               <div id="savedTicketsList" class="saved-ticket-list"></div>
             </div>
           </aside>
 
           <div id="schedulerPanel" class="stationery-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SEITE 7: IMPRESSUM & WIDERRUFSBELEHRUNG (§ 5 DDG, § 18 MStV)        -->
+    <!-- =================================================================== -->
+    <section id="page-impressum" class="page-view" aria-label="Impressum">
+      <div class="subpage-head">
+        <div class="wrap">
+          <div class="subpage-head-grid">
+            <div>
+              <span class="kicker">Rechtliche Angaben</span>
+              <h1 style="margin-bottom: 0;">Impressum</h1>
+            </div>
+            <p class="intro-lead" style="margin-bottom: 0;">
+              Pflichtangaben gemäß § 5 Digitale-Dienste-Gesetz (DDG) und § 18 Abs. 2 Medienstaatsvertrag (MStV).
+            </p>
+          </div>
+          <div class="anchor-nav">
+            <button type="button" class="anchor-link" data-scroll-only="impressum-angaben">Anbieterkennzeichnung</button>
+            <button type="button" class="anchor-link" data-scroll-only="impressum-heilkunde">Abgrenzung zur Heilkunde</button>
+            <button type="button" class="anchor-link" data-scroll-only="widerruf">Widerrufsbelehrung</button>
+            <a href="#datenschutz" class="anchor-link" data-page-target="datenschutz">Zur Datenschutzerklärung &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="band">
+        <div class="wrap contact-layout">
+          <aside class="dossier-margin">
+            <span class="kicker">Schnellübersicht</span>
+            <h3>Anbieterin</h3>
+            <div class="margin-item">
+              <span class="margin-key">Name</span>
+              <span class="margin-val">Klara Weber</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Tätigkeit</span>
+              <span class="margin-val">Systemische &amp; Psychologische Beratung (freiberuflich, außerhalb der Heilkunde)</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Ort</span>
+              <span class="margin-val">54290 Trier · Deutschland</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">E-Mail</span>
+              <span class="margin-val">kontakt@klara-weber.de</span>
+            </div>
+          </aside>
+
+          <div class="stationery-box legal-doc">
+            <div id="impressum-angaben" class="legal-section">
+              <span class="kicker">§ 5 DDG</span>
+              <h2>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</h2>
+              <p>
+                <strong>Klara Weber</strong><br />
+                Systemische &amp; Psychologische Beratung in der Natur<br />
+                <span class="legal-placeholder">[Vor Live-Betrieb ergänzen: Straße und Hausnummer]</span><br />
+                54290 Trier<br />
+                Deutschland
+              </p>
+
+              <h3>Kontakt</h3>
+              <p>
+                Telefon: <span class="legal-placeholder">[Vor Live-Betrieb ergänzen: z. B. +49 (0) 170 …]</span><br />
+                E-Mail: <a href="mailto:kontakt@klara-weber.de" class="link-underline">kontakt@klara-weber.de</a>
+              </p>
+
+              <h3>Umsatzsteuer-Angabe</h3>
+              <p>
+                Gemäß § 19 Abs. 1 UStG wird keine Umsatzsteuer berechnet und ausgewiesen (Kleinunternehmerregelung).
+                <br />
+                <small style="color: var(--ink-muted);">Hinweis für den Live-Betrieb: Sofern eine Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG besteht oder auf die Kleinunternehmerregelung verzichtet wird, ist diese Angabe entsprechend anzupassen.</small>
+              </p>
+
+              <h3>Redaktionell verantwortlich (§ 18 Abs. 2 MStV)</h3>
+              <p>
+                Klara Weber<br />
+                <span class="legal-placeholder">[Straße und Hausnummer wie oben]</span>, 54290 Trier
+              </p>
+            </div>
+
+            <div id="impressum-heilkunde" class="legal-section">
+              <span class="kicker">Rechtlicher Rahmen der Beratung</span>
+              <h2>Berufsrechtlicher Hinweis &amp; Abgrenzung zur Heilkunde</h2>
+              <p>
+                Die Berufsbezeichnungen „Systemische Beraterin“ und „Psychologische Beraterin“ unterliegen in Deutschland keinem gesetzlichen Berufsrecht mit staatlicher Kammerzugehörigkeit. Basis meiner Tätigkeit sind das abgeschlossene Hochschulstudium der Sozialen Arbeit (B.A.), die staatliche Anerkennung als examinierte Gesundheits- und Krankenpflegerin sowie zertifizierte Weiterbildungen in Systemischer Beratung (SGST) und Psychologischer Beratung.
+              </p>
+              <p>
+                <strong>Wichtiger Hinweis zur Abgrenzung:</strong> Die angebotene systemische und psychologische Beratung (einschließlich Walk &amp; Talk sowie begleitender Impulse aus der Achtsamkeits- und Wildkräuterpädagogik) ist eine beratende und präventive Dienstleistung <strong>außerhalb der Heilkunde</strong>. Es werden keine medizinischen, psychiatrischen oder psychotherapeutischen Diagnosen gestellt und keine psychischen oder körperlichen Erkrankungen im Sinne des Psychotherapeutengesetzes (PsychThG) oder des Heilpraktikergesetzes (HeilprG) behandelt. Die Beratung ersetzt keine ärztliche oder psychotherapeutische Behandlung.
+              </p>
+            </div>
+
+            <div class="legal-section">
+              <span class="kicker">Streitbeilegung</span>
+              <h2>Verbraucherstreitbeilegung (§ 36 VSBG)</h2>
+              <p>
+                Ich bin weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle im Sinne des Verbraucherstreitbeilegungsgesetzes (VSBG) teilzunehmen.
+              </p>
+            </div>
+
+            <div id="widerruf" class="legal-section">
+              <span class="kicker">Verbraucherinformationen (§§ 312g, 355 BGB)</span>
+              <h2>Widerrufsbelehrung für Verbraucherinnen und Verbraucher</h2>
+              <h3>Widerrufsrecht</h3>
+              <p>
+                Verbraucherinnen und Verbraucher (§ 13 BGB) haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen einen im Fernabsatz geschlossenen Beratungsvertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+              </p>
+              <p>
+                Um dein Widerrufsrecht auszuüben, musst du mich (<strong>Klara Weber, <span class="legal-placeholder">[Straße Hausnummer]</span>, 54290 Trier, E-Mail: kontakt@klara-weber.de</strong>) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über deinen Entschluss, diesen Vertrag zu widerrufen, informieren. Zur Wahrung der Widerrufsfrist reicht es aus, dass du die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absendest.
+              </p>
+              <h3>Folgen des Widerrufs</h3>
+              <p>
+                Wenn du diesen Vertrag widerrufst, habe ich dir alle Zahlungen, die ich von dir erhalten habe, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über deinen Widerruf dieses Vertrags bei mir eingegangen ist. Für diese Rückzahlung verwende ich dasselbe Zahlungsmittel, das du bei der ursprünglichen Transaktion eingesetzt hast, es sei denn, mit dir wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden dir wegen dieser Rückzahlung Entgelte berechnet.
+              </p>
+              <p>
+                Hast du verlangt, dass die Beratungsdienstleistung während der Widerrufsfrist beginnen soll, so hast du mir einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem du mich von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichtest, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht (§ 357a Abs. 2 BGB).
+              </p>
+            </div>
+
+            <div class="legal-section">
+              <span class="kicker">Urheberrecht</span>
+              <h2>Haftung für Inhalte &amp; Urheberrecht</h2>
+              <p>
+                Die durch die Seitenbetreiberin erstellten Inhalte, Texte und Fotografien auf diesen Seiten unterliegen dem deutschen Urheberrecht (UrhG). Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der vorherigen schriftlichen Zustimmung von Klara Weber.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SEITE 8: DATENSCHUTZERKLÄRUNG (DSGVO & TDDDG — OHNE COOKIES/TRACKING)-->
+    <!-- =================================================================== -->
+    <section id="page-datenschutz" class="page-view" aria-label="Datenschutzerklärung">
+      <div class="subpage-head">
+        <div class="wrap">
+          <div class="subpage-head-grid">
+            <div>
+              <span class="kicker">DSGVO &amp; TDDDG</span>
+              <h1 style="margin-bottom: 0;">Datenschutzerklärung</h1>
+            </div>
+            <p class="intro-lead" style="margin-bottom: 0;">
+              Datenschutzkonform ohne Cookies, ohne Browser-Speicher, ohne Tracking und ohne externe Drittanbieter-Skripte.
+            </p>
+          </div>
+          <div class="anchor-nav">
+            <button type="button" class="anchor-link" data-scroll-only="ds-grundsatz">Kein Tracking &amp; keine Cookies</button>
+            <button type="button" class="anchor-link" data-scroll-only="ds-hosting">Hosting &amp; Server-Logfiles</button>
+            <button type="button" class="anchor-link" data-scroll-only="ds-kontakt">Kontakt &amp; Buchung</button>
+            <button type="button" class="anchor-link" data-scroll-only="ds-rechte">Deine Rechte</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="band">
+        <div class="wrap contact-layout">
+          <aside class="dossier-margin">
+            <span class="kicker">Datenschutz auf einen Blick</span>
+            <h3>Technischer Status</h3>
+            <div class="margin-item">
+              <span class="margin-key">Cookies (§ 25 TDDDG)</span>
+              <span class="margin-val">Keine Cookies (0 Cookies)</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">LocalStorage / SessionStorage</span>
+              <span class="margin-val">Kein Zugriff auf den Endgeräte-Speicher</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Analyse &amp; Tracking</span>
+              <span class="margin-val">Kein Google Analytics, keine Pixel, kein Profiling</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Schriftarten &amp; Medien</span>
+              <span class="margin-val">100 % lokal (keine Google Fonts, keine externen CDNs)</span>
+            </div>
+            <div class="margin-item">
+              <span class="margin-key">Aufsichtsbehörde (RLP)</span>
+              <span class="margin-val">LfDI Rheinland-Pfalz, Mainz</span>
+            </div>
+          </aside>
+
+          <div class="stationery-box legal-doc">
+            <div class="legal-section">
+              <span class="kicker">1. Verantwortliche Stelle</span>
+              <h2>Verantwortliche gemäß Art. 4 Nr. 7 DSGVO</h2>
+              <p>
+                Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br />
+                <strong>Klara Weber</strong><br />
+                Systemische &amp; Psychologische Beratung in der Natur<br />
+                <span class="legal-placeholder">[Vor Live-Betrieb ergänzen: Straße und Hausnummer]</span><br />
+                54290 Trier, Deutschland<br />
+                E-Mail: <a href="mailto:kontakt@klara-weber.de" class="link-underline">kontakt@klara-weber.de</a><br />
+                Telefon: <span class="legal-placeholder">[Vor Live-Betrieb ergänzen]</span>
+              </p>
+              <p>
+                Eine gesetzliche Pflicht zur Bestellung einer oder eines Datenschutzbeauftragten besteht aufgrund der Unternehmensgröße (Einzelpraxis, Art. 37 DSGVO i. V. m. § 38 BDSG) nicht.
+              </p>
+            </div>
+
+            <div id="ds-grundsatz" class="legal-section">
+              <span class="kicker">2. Endgeräte-Schutz nach § 25 TDDDG</span>
+              <h2>Keine Cookies, kein Browser-Speicher, kein Tracking</h2>
+              <p>
+                Diese Website ist nach dem Grundsatz der Datenminimierung (Art. 5 Abs. 1 lit. c DSGVO) und der Privatsphäre durch Technikgestaltung („Privacy by Design“, Art. 25 DSGVO) aufgebaut:
+              </p>
+              <ul class="dash-list">
+                <li><strong>Keine Cookies:</strong> Es werden weder technisch notwendige noch optionale Cookies auf deinem Endgerät gespeichert oder ausgelesen (§ 25 TDDDG). Ein Cookie-Einwilligungsbanner ist daher rechtlich nicht erforderlich.</li>
+                <li><strong>Kein LocalStorage oder SessionStorage:</strong> Auch andere Speichermechanismen deines Browsers (Web Storage, IndexedDB) werden nicht genutzt. Eingaben in der Buchungs-Vorschau verbleiben ausschließlich flüchtig im Arbeitsspeicher des geöffneten Browser-Tabs und verfallen beim Schließen oder Neuladen der Seite sofort.</li>
+                <li><strong>Kein Tracking &amp; keine Reichweitenmessung:</strong> Es werden keinerlei Analyse-, Statistik- oder Marketing-Dienste (wie Google Analytics, Matomo oder Social-Media-Pixel) eingesetzt.</li>
+                <li><strong>Keine externen Schriftarten oder CDNs:</strong> Alle Schriften sind lokale Systemschriften deines Endgeräts; sämtliche Bilder werden direkt vom Webserver dieser Seite ausgeliefert. Beim Aufruf der Seite findet keine Verbindung zu Servern von Google Fonts, Kartenanbietern oder Videoportalen statt.</li>
+              </ul>
+            </div>
+
+            <div id="ds-hosting" class="legal-section">
+              <span class="kicker">3. Hosting &amp; Server-Logfiles</span>
+              <h2>Bereitstellung der Website über GitHub Pages</h2>
+              <p>
+                Diese Website wird als statische Website über den Dienst <strong>GitHub Pages</strong> gehostet. Anbieter für Nutzerinnen und Nutzer im Europäischen Wirtschaftsraum ist die GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande (Muttergesellschaft: GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA).
+              </p>
+              <p>
+                Beim Aufruf dieser Website übermittelt dein Browser technisch bedingt automatisch folgende Daten an den ausliefernden Webserver (sogenannte Server-Logfiles):
+              </p>
+              <ul class="dash-list">
+                <li>IP-Adresse des anfragenden Endgeräts</li>
+                <li>Datum und Uhrzeit der Serveranfrage</li>
+                <li>Aufgerufene Seite bzw. Datei (URL) und HTTP-Statuscode</li>
+                <li>Übertragene Datenmenge</li>
+                <li>Browsertyp, Browserversion und verwendetes Betriebssystem</li>
+                <li>Referrer-URL (sofern vom Browser übermittelt; diese Seite setzt zum Schutz deiner Privatsphäre die strikte Referrer-Policy <code>same-origin</code>)</li>
+              </ul>
+              <p>
+                <strong>Zweck und Rechtsgrundlage:</strong> Die kurzzeitige Verarbeitung dieser Verbindungsdaten ist technisch erforderlich, um dir die Website im Browser auszuliefern, die Systemsicherheit zu gewährleisten und Missbrauch (z. B. DDoS-Angriffe) abzuwehren. Rechtsgrundlage ist <strong>Art. 6 Abs. 1 lit. f DSGVO</strong> (berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung des Online-Angebots). Eine Zusammenführung dieser Daten mit anderen Datenquellen durch mich findet nicht statt.
+              </p>
+              <p>
+                <strong>Drittlandtransfer (USA):</strong> Soweit im Rahmen des CDN- und Serverbetriebs von GitHub Pages technische Verbindungsdaten durch die GitHub, Inc. bzw. Microsoft Corporation in den USA verarbeitet werden, stützt sich die Übermittlung auf den Angemessenheitsbeschluss der Europäischen Kommission zum <strong>EU-U.S. Data Privacy Framework (DPF)</strong> gemäß Art. 45 DSGVO (GitHub, Inc. und Microsoft Corporation sind aktiv unter dem DPF zertifiziert) sowie ergänzend auf die Standardvertragsklauseln der EU-Kommission gemäß Art. 46 Abs. 2 lit. c DSGVO.
+              </p>
+            </div>
+
+            <div id="ds-kontakt" class="legal-section">
+              <span class="kicker">4. Kontaktaufnahme, Buchung &amp; Beratung</span>
+              <h2>Anfragen per E-Mail, Telefon und Formularen</h2>
+              <p>
+                <strong>Hinweis zum aktuellen Vorschau-Status:</strong> Auf dieser Vorschau-Website werden Eingaben im Kontaktformular, im Kennenlerngespräch-Dialog und im Ticketshop ausschließlich lokal im Arbeitsspeicher deines Browsers zu Demonstrationszwecken dargestellt; es erfolgt aktuell noch keine Übertragung an einen Server oder E-Mail-Dienst. Auch der Kalender-Export (<code>.ics</code>-Datei) wird vollständig lokal in deinem Browser erzeugt.
+              </p>
+              <p>
+                Wenn du per <strong>E-Mail</strong> oder <strong>Telefon</strong> direkt Kontakt mit mir aufnimmst (sowie im regulären Live-Betrieb der Buchungs- und Kontaktformulare), werden die von dir mitgeteilten Angaben (z. B. Name, E-Mail-Adresse, Telefonnummer, Terminwunsch und Inhalt deiner Nachricht) verarbeitet, um deine Anfrage zu beantworten bzw. den Beratungsvertrag vorzubereiten und durchzuführen.
+              </p>
+              <ul class="dash-list">
+                <li><strong>Rechtsgrundlage Vertragsanbahnung &amp; Beratung:</strong> Art. 6 Abs. 1 lit. b DSGVO (Durchführung vorvertraglicher Maßnahmen und Erfüllung eines Beratungsvertrags) sowie bei allgemeinen Anfragen Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der sachgerechten Beantwortung).</li>
+                <li><strong>Besondere Kategorien personenbezogener Daten (Art. 9 DSGVO):</strong> Bitte übermittle per unverschlüsselter E-Mail möglichst keine sensiblen Gesundheitsdaten. Soweit du mir im Rahmen der Kontaktaufnahme oder Beratung freiwillig sensible Angaben zur persönlichen Lebens- oder Gesundheitssituation anvertraust, erfolgt deren Verarbeitung vertraulich auf Grundlage deiner ausdrücklichen Einwilligung gemäß Art. 9 Abs. 2 lit. a DSGVO.</li>
+                <li><strong>Speicherdauer &amp; gesetzliche Aufbewahrungspflichten:</strong> Anfragen, aus denen kein Beratungsverhältnis entsteht, werden gelöscht, sobald dein Anliegen abschließend geklärt ist. Im Falle einer kostenpflichtigen Buchung werden steuer- und handelsrechtlich relevante Abrechnungsunterlagen gemäß Art. 6 Abs. 1 lit. c DSGVO i. V. m. § 147 AO (10 Jahre für Buchungsbelege/Rechnungen) bzw. § 257 HGB (6 Jahre für Geschäftsbriefe) aufbewahrt und nach Fristablauf gelöscht.</li>
+              </ul>
+            </div>
+
+            <div class="legal-section">
+              <span class="kicker">5. Transportsicherheit</span>
+              <h2>SSL- bzw. TLS-Verschlüsselung (HTTPS)</h2>
+              <p>
+                Diese Website nutzt aus Sicherheitsgründen und zum Schutz der Übertragung eine aktuelle TLS-Verschlüsselung (erkennbar an <code>https://</code> und dem Schloss-Symbol in der Adresszeile deines Browsers).
+              </p>
+            </div>
+
+            <div id="ds-rechte" class="legal-section">
+              <span class="kicker">6. Betroffenenrechte</span>
+              <h2>Deine Rechte nach der DSGVO</h2>
+              <p>
+                Dir stehen hinsichtlich der dich betreffenden personenbezogenen Daten jederzeit folgende gesetzliche Rechte gegenüber der verantwortlichen Stelle zu:
+              </p>
+              <ul class="dash-list">
+                <li><strong>Recht auf Auskunft</strong> über die verarbeiteten Daten (Art. 15 DSGVO)</li>
+                <li><strong>Recht auf Berichtigung</strong> unrichtiger oder unvollständiger Daten (Art. 16 DSGVO)</li>
+                <li><strong>Recht auf Löschung</strong> („Recht auf Vergessenwerden“, Art. 17 DSGVO), soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen</li>
+                <li><strong>Recht auf Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO)</li>
+                <li><strong>Recht auf Datenübertragbarkeit</strong> in einem gängigen, maschinenlesbaren Format (Art. 20 DSGVO)</li>
+                <li><strong>Recht auf Widerruf erteilter Einwilligungen</strong> jederzeit mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO); die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt.</li>
+              </ul>
+
+              <div class="legal-highlight-box">
+                <h3 style="margin-top: 0; margin-bottom: 8px;">Widerspruchsrecht nach Art. 21 DSGVO</h3>
+                <p style="margin-bottom: 0;">
+                  Soweit personenbezogene Daten auf Grundlage von <strong>Art. 6 Abs. 1 lit. f DSGVO</strong> (berechtigtes Interesse) verarbeitet werden, hast du das Recht, gemäß <strong>Art. 21 DSGVO</strong> jederzeit aus Gründen, die sich aus deiner besonderen Situation ergeben, Widerspruch gegen die Verarbeitung einzulegen. Zur Ausübung genügt eine formlose Mitteilung per E-Mail an <a href="mailto:kontakt@klara-weber.de" class="link-underline">kontakt@klara-weber.de</a>.
+                </p>
+              </div>
+
+              <h3>Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO)</h3>
+              <p>
+                Unbeschadet eines anderweitigen verwaltungsrechtlichen oder gerichtlichen Rechtsbehelfs steht dir das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde zu, wenn du der Ansicht bist, dass die Verarbeitung der dich betreffenden personenbezogenen Daten gegen die DSGVO verstößt. Die für den Sitz in Trier zuständige Aufsichtsbehörde ist:
+              </p>
+              <p style="margin-bottom: 0;">
+                <strong>Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz (LfDI)</strong><br />
+                Hintere Bleiche 34, 55116 Mainz<br />
+                Postfach 30 40, 55020 Mainz<br />
+                Telefon: +49 (0) 6131 8920-0 · E-Mail: poststelle@datenschutz.rlp.de
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1019,7 +1331,7 @@
           </p>
         </div>
         <div>
-          <div class="footer-heading">Seiten</div>
+          <div class="footer-heading">Seiten &amp; Rechtliches</div>
           <ul class="footer-nav">
             <li><button type="button" data-page-target="start">Start</button></li>
             <li><button type="button" data-page-target="einzelberatung">Einzelberatung</button></li>
@@ -1027,19 +1339,27 @@
             <li><button type="button" data-page-target="ticketshop">Ticketshop &amp; Terminwahl</button></li>
             <li><button type="button" data-page-target="ueber-mich">Über mich</button></li>
             <li><button type="button" data-page-target="kontakt">Kontakt</button></li>
+            <li><a href="#impressum" data-page-target="impressum">Impressum &amp; Widerruf</a></li>
+            <li><a href="#datenschutz" data-page-target="datenschutz">Datenschutzerklärung</a></li>
           </ul>
         </div>
         <div>
           <div class="footer-heading">Fachlicher Hinweis</div>
           <p style="font-size: 0.83rem; margin: 0; color: var(--ink-muted);">
-            Systemische und psychologische Beratung sowie Inhalte zu Achtsamkeit, Wildkräutern und Adaptogenen dienen der Prävention und persönlichen Entwicklung und ersetzen keine ärztliche, heilkundliche oder psychotherapeutische Behandlung.
+            Systemische und psychologische Beratung sowie Inhalte zu Achtsamkeit, Wildkräutern und Adaptogenen dienen der Prävention und persönlichen Entwicklung außerhalb der Heilkunde und ersetzen keine ärztliche oder psychotherapeutische Behandlung.
           </p>
         </div>
       </div>
 
       <div class="footer-legal">
-        <span>&copy; 2026 Klara Weber · Trier</span>
-        <span>Impressum · Datenschutz</span>
+        <span>&copy; 2026 Klara Weber · Trier · Keine Cookies &amp; kein Tracking</span>
+        <div class="footer-legal-links">
+          <a href="#impressum" data-page-target="impressum">Impressum</a>
+          <span aria-hidden="true">·</span>
+          <a href="#impressum" data-page-target="impressum" data-scroll-to="widerruf">Widerrufsbelehrung</a>
+          <span aria-hidden="true">·</span>
+          <a href="#datenschutz" data-page-target="datenschutz">Datenschutzerklärung</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -1084,14 +1404,18 @@
           <input id="bookingEmail" type="email" required placeholder="name@beispiel.de" />
         </div>
 
-        <button type="submit" class="btn btn--clay" style="width: 100%;">Termin anfragen</button>
+        <p class="form-privacy-note" style="margin: 0;">
+          Angaben werden nur zur Terminabstimmung genutzt (Art. 6 Abs. 1 lit. b DSGVO; in dieser Vorschau ohne Serverübertragung). Siehe <a href="#datenschutz" class="link-underline" data-page-target="datenschutz">Datenschutzerklärung</a>.
+        </p>
+
+        <button type="submit" class="btn btn--clay" style="width: 100%;">Termin kostenfrei anfragen</button>
       </form>
 
       <div id="bookingSuccess" class="notice-box" style="margin-top: 16px;">
         <h3 style="margin-bottom: 6px;">Dein Wunschtermin ist vorgemerkt!</h3>
         <p style="color: var(--moss-ink); margin-bottom: 14px;">
           Termin: <strong data-booked-slot></strong>.<br />
-          Im Live-Betrieb wird hier automatisch eine Kalendereinladung (z. B. über Cal.com oder Calendly) versendet.
+          Im Live-Betrieb erhältst du die Terminbestätigung samt Kalendereinladung (.ics) direkt per E-Mail – ohne externe Tracking-Dienste.
         </p>
         <button type="button" id="resetBookingBtn" class="btn btn--moss btn--sm">Schließen</button>
       </div>

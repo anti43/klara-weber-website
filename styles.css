@@ -1011,16 +1011,20 @@ p {
   gap: 7px;
 }
 
-.footer-nav button {
+.footer-nav button,
+.footer-nav a {
   background: none;
   border: none;
   padding: 0;
   color: var(--ink-soft);
   cursor: pointer;
   text-align: left;
+  font-size: inherit;
+  font-family: inherit;
 }
 
-.footer-nav button:hover {
+.footer-nav button:hover,
+.footer-nav a:hover {
   color: var(--green);
   text-decoration: underline;
 }
@@ -1030,9 +1034,106 @@ p {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: 12px;
   font-size: 0.8rem;
   color: var(--ink-muted);
+}
+
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-legal-links a {
+  color: var(--petrol);
+  font-weight: 500;
+}
+
+.footer-legal-links a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.mobile-legal-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.mobile-legal-links a {
+  color: var(--petrol);
+  font-weight: 500;
+}
+
+.price-legal-note {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  margin: 18px 0 0;
+}
+
+.form-privacy-note {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   IMPRESSUM & DATENSCHUTZ — Editorial Legal Pages
+   ========================================================================== */
+.legal-doc {
+  display: grid;
+  gap: 32px;
+}
+
+.legal-section {
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 100px;
+}
+
+.legal-section:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.legal-section h2 {
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  margin-bottom: 12px;
+}
+
+.legal-section h3 {
+  font-size: 1.02rem;
+  margin: 18px 0 8px;
+  color: var(--petrol);
+}
+
+.legal-placeholder {
+  display: inline-block;
+  background-color: var(--sage-wash);
+  color: var(--green-dark);
+  border: 1px dashed var(--green);
+  border-radius: 4px;
+  padding: 1px 7px;
+  font-size: 0.88em;
+  font-weight: 500;
+}
+
+.legal-highlight-box {
+  margin: 18px 0 22px;
+  padding: 18px 20px;
+  background-color: var(--paper-alt);
+  border-left: 3px solid var(--petrol);
+  border-radius: 0 var(--radius) var(--radius) 0;
 }
 
 /* ==========================================================================
