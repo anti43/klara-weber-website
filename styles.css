@@ -465,11 +465,12 @@ p {
 
 .photo-frame--hero img {
   aspect-ratio: 4 / 3;
-  object-position: center 40%;
+  object-position: center center;
 }
 
 .photo-frame--portrait img {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
+  object-position: center center;
 }
 
 .photo-frame--still img {
