@@ -11,7 +11,7 @@ Frischer, moderner und professioneller Website-Entwurf in **Petrol, Grün & Wei�
 6. **Kontakt** (`#kontakt`) – Direkter Kontakt, Erstgespräch & Anfrageformular mit Themen-Vorauswahl.
 
 ## Aktuell sichtbare & für später vorbereitete Angebote
-- **Aktuell aktiv:** Systemische & psychologische Einzelberatung (Walk & Talk 60 Min. / 90 Min., aufsuchend oder online) + kostenfreies Kennenlerngespräch (20 Min.).
+- **Aktuell aktiv:** Systemische & psychologische Einzelberatung (Walk & Talk 60 Min. / 90 Min., aufsuchend oder online) + kostenfreies Kennenlerngespräch (10 Min.).
 - **Für später vorbereitet & ausgeblendet:** `Mama-Sprechstunde`, `Business Soul Circle`, `Mama-(T)Räume` sowie `Achtsamkeits- & Natur-Resilienztrainings für Gruppen & Firmen`. Alle Inhalte bleiben fertig im HTML erhalten (markiert mit `data-future-offer="..."` sowie `class="... is-future-hidden" hidden`) und können jederzeit einzeln wieder eingeblendet werden.
 
 ## Nächste Schritte für den Live-Betrieb

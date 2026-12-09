@@ -98,8 +98,8 @@
     kennenlernen: {
       id: "kennenlernen",
       cat: "einzel",
-      title: "Kennenlerngespräch (20 Min.)",
-      meta: "Kostenfreies Vorgespräch per Telefon oder Video",
+      title: "Kennenlerngespräch (10 Min.)",
+      meta: "Kostenfreies Vorgespräch (10 Min.) per Telefon oder Video",
       price: 0,
       sessions: 1,
       isGroup: false,
@@ -533,9 +533,14 @@
     if (!ticket || !ticket.appointments[apptIndex]) return;
     const appt = ticket.appointments[apptIndex];
     const hourMatch = appt.time.match(/(\d{2}):(\d{2})/);
-    const hh = hourMatch ? hourMatch[1] : "10";
-    const mm = hourMatch ? hourMatch[2] : "00";
-    const endH = String(Math.min(22, parseInt(hh, 10) + 1)).padStart(2, "0");
+    const hhNum = hourMatch ? parseInt(hourMatch[1], 10) : 10;
+    const mmNum = hourMatch ? parseInt(hourMatch[2], 10) : 0;
+    const durationMin = ticket.ticketId === "kennenlernen" ? 10 : ticket.ticketId === "walk-90" ? 90 : 60;
+    const endTotalMin = Math.min(23 * 60 + 50, hhNum * 60 + mmNum + durationMin);
+    const hh = String(hhNum).padStart(2, "0");
+    const mm = String(mmNum).padStart(2, "0");
+    const endH = String(Math.floor(endTotalMin / 60)).padStart(2, "0");
+    const endM = String(endTotalMin % 60).padStart(2, "0");
 
     const ics = [
       "BEGIN:VCALENDAR",
@@ -544,7 +549,7 @@
       "BEGIN:VEVENT",
       `UID:${ticket.code}-${apptIndex}@klara-weber.de`,
       `DTSTART:${appt.iso}T${hh}${mm}00`,
-      `DTEND:${appt.iso}T${endH}${mm}00`,
+      `DTEND:${appt.iso}T${endH}${endM}00`,
       `SUMMARY:${ticket.title} — Klara Weber`,
       `LOCATION:${appt.mode}`,
       `DESCRIPTION:Buchungscode: ${ticket.code}\\nKontakt: kontakt@klara-weber.de`,
