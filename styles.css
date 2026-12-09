@@ -761,6 +761,10 @@ p {
   color: var(--petrol);
 }
 
+.editorial-quote--on-sage {
+  background-color: var(--white);
+}
+
 /* Vita */
 .vita-grid {
   display: grid;
